@@ -1,0 +1,32 @@
+kind = "web"
+  previewPath = "/"
+  title = "ix:x — SSC Prep"
+  version = "1.0.0"
+  id = "artifacts/ssc-prep"
+  router = "path"
+
+  [[integratedSkills]]
+  name = "react-vite"
+  version = "1.0.0"
+
+  [[services]]
+  name = "web"
+  paths = [ "/" ]
+  localPort = 23914
+
+  [services.development]
+  run = "pnpm --filter @workspace/ssc-prep run dev"
+
+  [services.production]
+  build = [ "pnpm", "--filter", "@workspace/ssc-prep", "run", "build" ]
+  publicDir = "artifacts/ssc-prep/dist/public"
+  serve = "static"
+
+  [[services.production.rewrites]]
+  from = "/*"
+  to = "/index.html"
+
+  [services.env]
+  PORT = "23914"
+  BASE_PATH = "/"
+  
