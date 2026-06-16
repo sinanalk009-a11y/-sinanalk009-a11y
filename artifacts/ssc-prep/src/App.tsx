@@ -11,16 +11,19 @@ import SubjectDetail from "./pages/SubjectDetail";
 import FocusMode from "./pages/FocusMode";
 import Settings from "./pages/Settings";
 import PYQSection from "./pages/PYQSection";
+import RevisionPage from "./pages/RevisionPage";
+import MiniDoraWelcome from "./components/MiniDoraWelcome";
 import TortoiseAI from "./components/TortoiseAI";
 import BottomNav from "./components/BottomNav";
 import { storage } from "./lib/storage";
 import { applyTheme, getThemeById } from "./lib/themes";
+import { isDoraActive, shouldShowDoraWelcome } from "./lib/doraMode";
 
 function AppRoutes() {
   const [location] = useLocation();
   const [currentSubject, setCurrentSubject] = useState<string | undefined>();
 
-  const hideNav = location.startsWith("/paper/") || location === "/focus";
+  const hideNav = location.startsWith("/paper/") || location === "/focus" || location === "/revision";
 
   return (
     <div className="min-h-screen pb-20" style={{ background: "var(--bg)", color: "var(--text)" }}>
@@ -37,6 +40,7 @@ function AppRoutes() {
         <Route path="/me" component={MeTab} />
         <Route path="/focus" component={FocusMode} />
         <Route path="/settings" component={Settings} />
+        <Route path="/revision" component={RevisionPage} />
       </Switch>
       {!hideNav && <BottomNav />}
       {!hideNav && <TortoiseAI currentSubject={currentSubject} />}
@@ -46,12 +50,17 @@ function AppRoutes() {
 
 export default function App() {
   const [onboarded, setOnboarded] = useState<boolean | null>(null);
+  const [showDoraWelcome, setShowDoraWelcome] = useState(false);
 
   useEffect(() => {
     const profile = storage.getProfile();
     setOnboarded(!!profile?.name);
     const savedTheme = localStorage.getItem("selected_theme") || "midnight";
     applyTheme(getThemeById(savedTheme));
+
+    if (isDoraActive() && shouldShowDoraWelcome()) {
+      setShowDoraWelcome(true);
+    }
   }, []);
 
   if (onboarded === null) {
@@ -64,6 +73,10 @@ export default function App() {
 
   if (!onboarded) {
     return <Onboarding onComplete={() => setOnboarded(true)} />;
+  }
+
+  if (showDoraWelcome) {
+    return <MiniDoraWelcome onDismiss={() => setShowDoraWelcome(false)} />;
   }
 
   return (

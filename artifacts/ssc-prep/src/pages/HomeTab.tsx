@@ -1,12 +1,13 @@
-import { useEffect, useState } from "react";
+import { useState, useEffect } from "react";
 import { Link } from "wouter";
+import { Flame, BookOpen, FileText, BarChart2, Settings, Zap, Timer, ClipboardList } from "lucide-react";
 import { storage } from "../lib/storage";
 import { computeReadiness, getReadinessLabel, getDaysUntilExam } from "../lib/readinessEngine";
 import { SUBJECTS, getTotalChapters } from "../data/syllabusData";
 import { ALL_BOARD_PAPERS } from "../data/allPapers";
 import { PREDICTED_PAPERS_2026 } from "../data/predictedPapers";
 import { ACHIEVEMENTS } from "../data/achievementsData";
-import { Zap, BookOpen, FileText, Target, Flame, Award, Clock, TrendingUp, BarChart2, ChevronRight, Settings, Timer } from "lucide-react";
+import { isDoraActive, getDoraGreeting, getDoraMotivation } from "../lib/doraMode";
 
 function ProgressRing({ value, size = 80, stroke = 6, color = 'var(--accent)' }: { value: number; size?: number; stroke?: number; color?: string }) {
   const r = (size - stroke) / 2;
@@ -28,6 +29,7 @@ export default function HomeTab() {
   const [chapters, setChapters] = useState(storage.getChapters());
   const [streak, setStreak] = useState(storage.getStreak());
   const [achievements, setAchievements] = useState(storage.getAchievements());
+  const [doraActive, setDoraActive] = useState(isDoraActive());
 
   useEffect(() => {
     setProfile(storage.getProfile());
@@ -35,6 +37,7 @@ export default function HomeTab() {
     setChapters(storage.getChapters());
     setStreak(storage.getStreak());
     setAchievements(storage.getAchievements());
+    setDoraActive(isDoraActive());
   }, []);
 
   const days = getDaysUntilExam();
@@ -57,13 +60,6 @@ export default function HomeTab() {
 
   const unlockedCount = achievements.length;
 
-  const greeting = () => {
-    const h = new Date().getHours();
-    if (h < 12) return "Good morning";
-    if (h < 17) return "Good afternoon";
-    return "Good evening";
-  };
-
   const glassStyle = {
     background: 'rgba(255,255,255,0.04)',
     backdropFilter: 'blur(12px)',
@@ -75,8 +71,16 @@ export default function HomeTab() {
       {/* Header */}
       <div className="px-5 pt-10 pb-4 flex items-center justify-between">
         <div>
-          <p className="text-xs mb-0.5" style={{ color: 'var(--text-muted)' }}>{greeting()},</p>
-          <h1 className="text-xl font-bold" style={{ color: 'var(--text)' }}>{profile?.name || "Student"} 👋</h1>
+          {doraActive ? (
+            <h1 className="text-xl font-bold" style={{ color: 'var(--text)' }}>{getDoraGreeting(profile?.name)}</h1>
+          ) : (
+            <>
+              <p className="text-xs mb-0.5" style={{ color: 'var(--text-muted)' }}>
+                {new Date().getHours() < 12 ? 'Good morning,' : new Date().getHours() < 17 ? 'Good afternoon,' : 'Good evening,'}
+              </p>
+              <h1 className="text-xl font-bold" style={{ color: 'var(--text)' }}>{profile?.name || "Student"} 👋</h1>
+            </>
+          )}
         </div>
         <div className="flex items-center gap-2">
           <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-full" style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
@@ -92,6 +96,25 @@ export default function HomeTab() {
       </div>
 
       <div className="px-4 space-y-4">
+
+        {/* Mini Dora Card */}
+        {doraActive && (
+          <div className="rounded-3xl p-4 relative overflow-hidden" style={{
+            background: 'linear-gradient(135deg, #1A1328ee, #24193Aee)',
+            border: '1px solid #B388FF33',
+            backdropFilter: 'blur(12px)',
+          }}>
+            <div style={{ position: 'absolute', top: -20, right: -20, width: 80, height: 80, borderRadius: '50%', background: 'radial-gradient(#B388FF20, transparent 70%)', filter: 'blur(8px)' }} />
+            <div className="flex items-start gap-3">
+              <div className="text-3xl flex-shrink-0">🦆</div>
+              <div className="flex-1">
+                <p className="text-xs font-bold mb-0.5" style={{ color: '#B388FF' }}>Mini Dora Mode</p>
+                <p className="text-sm leading-snug" style={{ color: '#EDE9FF' }}>{getDoraMotivation()}</p>
+              </div>
+            </div>
+          </div>
+        )}
+
         {/* Readiness Hero Card — glass */}
         <div className="rounded-3xl p-5 relative overflow-hidden" style={{ ...glassStyle, background: `linear-gradient(135deg, var(--accent)22, var(--accent)08)`, border: '1px solid var(--accent)33' }}>
           <div className="flex items-center justify-between">
@@ -159,6 +182,20 @@ export default function HomeTab() {
               </Link>
             ))}
           </div>
+
+          {/* Smart Revision Banner */}
+          <Link href="/revision">
+            <div className="mt-3 rounded-2xl p-4 flex items-center gap-3" style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
+              <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: '#8B5CF622' }}>
+                <ClipboardList className="w-5 h-5" style={{ color: '#8B5CF6' }} />
+              </div>
+              <div className="flex-1">
+                <div className="text-sm font-semibold" style={{ color: 'var(--text)' }}>Smart Revision</div>
+                <div className="text-[10px]" style={{ color: 'var(--text-muted)' }}>85 concepts ranked by exam frequency</div>
+              </div>
+              <div className="text-xs px-2 py-1 rounded-lg font-medium" style={{ background: '#8B5CF622', color: '#8B5CF6' }}>New</div>
+            </div>
+          </Link>
         </div>
 
         {/* Subject Radar — glass */}
@@ -219,7 +256,9 @@ export default function HomeTab() {
         {/* Achievements */}
         <div className="rounded-2xl p-4" style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
           <div className="flex items-center justify-between mb-3">
-            <h2 className="text-sm font-semibold" style={{ color: 'var(--text)' }}>Achievements</h2>
+            <h2 className="text-sm font-semibold" style={{ color: 'var(--text)' }}>
+              {doraActive ? '🦆 Achievements' : 'Achievements'}
+            </h2>
             <span className="text-xs" style={{ color: 'var(--text-muted)' }}>{unlockedCount}/{ACHIEVEMENTS.length} unlocked</span>
           </div>
           <div className="flex gap-2 flex-wrap">

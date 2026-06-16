@@ -1,0 +1,1159 @@
+
+╔══════════════════════════════════════════════════════════════════════════════════════════════╗
+║       SSC MAHARASHTRA BOARD — STD 10TH                                                     ║
+║       DEEP SYLLABUS AUDIT & CONCEPT FREQUENCY ANALYSIS                                      ║
+║       Source: Question Papers 2019–2026 + Web Research                                      ║
+║       All Subjects | Filtered by: MUST DO / HIGH / MEDIUM / LOW CHANCE                     ║
+╚══════════════════════════════════════════════════════════════════════════════════════════════╝
+
+HOW TO USE THIS FILE:
+──────────────────────────────────────────────────────────────
+★ MUST DO    → Appeared in 6–7 years | Extremely high chance of appearing again
+★ HIGH       → Appeared in 4–5 years | Very likely to appear
+★ MEDIUM     → Appeared in 2–3 years | Possible but not guaranteed
+★ LOW        → Appeared in 1 year only | Still part of syllabus but less likely
+
+NOTE: Paper years analysed: 2019, 2020, 2022, 2023, 2024, 2025, 2026 (7 sets)
+NOTE: Geography papers start from 2022 (5 years of data for that subject)
+
+══════════════════════════════════════════════════════════════════════════════════════════════
+                       SUBJECT 1: MATHEMATICS PAPER 1 (ALGEBRA)
+══════════════════════════════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★★ MUST DO CONCEPTS (Appeared ALL 7 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. ARITHMETIC PROGRESSION (AP)
+   ● nth term formula: tn = a + (n-1)d
+   ● Sum of n terms: Sn = n/2 [2a + (n-1)d]
+   ● Finding common difference (d), first term (a), or total savings problems
+   ● Word problems: savings, seats in auditorium, instalments
+   ● Proof type: If 9th term = 0, prove 29th term = double of 19th term
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+2. QUADRATIC EQUATIONS
+   ● Factorisation method (splitting middle term)
+   ● Formula/Sridharacharya method: x = [-b ± √(b²-4ac)] / 2a
+   ● Discriminant (b²-4ac): nature of roots (real/equal/imaginary)
+   ● Word problems: tank filling, two numbers, age problems
+   ● Sum and product of roots: forming quadratic from given roots
+   ● Standard form: ax² + bx + c = 0
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+3. LINEAR EQUATIONS IN TWO VARIABLES (SIMULTANEOUS EQUATIONS)
+   ● Cramer's Rule: using determinants Dx, Dy, D
+   ● Graphical method (plotting lines, finding intersection point)
+   ● Algebraic methods (substitution, elimination, cross-multiplication)
+   ● Value of x+y or x-y given special sum/difference equations (trick questions)
+   ● Word problems: rectangle dimensions, ages, fractions, digits
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+4. DETERMINANTS
+   ● Finding value of 2x2 determinant
+   ● Degree of determinant
+   ● Using determinants in Cramer's rule
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+5. PROBABILITY
+   ● Sample space (S), Events (A, B), n(S), n(A), P(A)
+   ● Coins: 1 coin, 2 coins (HH, HT, TH, TT)
+   ● Dice: face values, prime numbers, numbers less than x
+   ● Cards: from a deck of 52 — red, black, ace, spade, face card
+   ● Two-digit numbers formed from digits (with/without repetition)
+   ● Coloured balls/balloons: probability of specific colour
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+6. STATISTICS – MEASURES OF CENTRAL TENDENCY
+   ● Mean: direct method, assumed mean method (∑fi·di / ∑fi)
+   ● Median: formula L + [(n/2 - cf) / f] × h
+   ● Mode: formula L + [(f1-f0) / (2f1-f0-f2)] × h
+   ● Modal class and Median class identification
+   ● Frequency distribution tables, cumulative frequency
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+7. STATISTICS – GRAPHS
+   ● Histogram (draw from frequency distribution)
+   ● Frequency polygon
+   ● Pie diagram (measure of central angle: component/total × 360°)
+   ● Finding value of x when total students/frequency given
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+8. GST (GOODS AND SERVICES TAX) — Financial Literacy
+   ● CGST, SGST, IGST (intrastate vs interstate)
+   ● GSTIN format: 15 alpha-numerals
+   ● Rate of GST on essential commodities = 0%
+   ● ITC (Input Tax Credit): taxable value × GST rate
+   ● GST payable = Output GST – ITC
+   ● Finding taxable value when total value (with GST) given
+   ● Rate calculation from invoice data
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+9. SHARES AND DIVIDENDS — Financial Literacy
+   ● FV (Face Value), MV (Market Value), Premium, Discount, At Par
+   ● Number of shares = Total Investment / MV
+   ● Brokerage (%), GST on brokerage
+   ● Rate of Return = (Total Dividend / Sum Invested) × 100
+   ● Dividend per share = FV × Rate of Dividend / 100
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★ HIGH CHANCE CONCEPTS (Appeared 4–5 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10. INCOME TAX
+    ● Assessment year vs Financial year
+    ● Calculation of net taxable income
+    ● Monthly income problems: savings, donations
+    [Appeared: 2019, 2020 only — lower in recent papers, but part of syllabus]
+
+11. SIMULTANEOUS EQUATIONS – GRAPHICAL (Area of Triangle)
+    ● Drawing both lines on same graph paper
+    ● Finding area of triangle formed by lines with X-axis
+    [Appeared: 2019, 2023, 2025]
+
+12. POLYNOMIAL EXPRESSION
+    ● Coefficient form, index form
+    ● Finding value of polynomial at given x
+    [Appeared: 2019, 2020]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★ MEDIUM CHANCE CONCEPTS (Appeared 2–3 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+13. RATIO AND PROPORTION
+    ● Simplifying ratios (dozen, units)
+    [Appeared: 2019, 2020]
+
+14. COMMERCIAL MATHEMATICS — LOSS/PROFIT
+    ● Gain percent = cost price problem
+    [Appeared: 2020]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+○ LOW CHANCE CONCEPTS (Appeared 1 year only)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+15. SETS (Union, Intersection, A∪B, A∩B)
+    [Appeared: 2019 only]
+
+
+══════════════════════════════════════════════════════════════════════════════════════════════
+                       SUBJECT 2: MATHEMATICS PAPER 2 (GEOMETRY)
+══════════════════════════════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★★ MUST DO CONCEPTS (Appeared ALL 7 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. SIMILARITY OF TRIANGLES
+   ● Tests: AA, SAS, SSS (stating test used is compulsory)
+   ● Basic Proportionality Theorem (BPT): If DE ∥ BC, then AD/DB = AE/EC
+   ● Converse of BPT
+   ● Angle Bisector Theorem
+   ● Ratio of areas = square of ratio of corresponding sides
+   ● Finding sides using similarity ratios
+   ● Trapezium: AB ∥ PQ ∥ DC → finding unknown segments
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+2. PYTHAGORAS THEOREM
+   ● Statement and proof (must be able to write with diagram)
+   ● Pythagorean triplets identification (MCQ every year: 3,4,5 / 8,15,17 / 5,12,13)
+   ● Application: finding sides of right triangle, height problems
+   ● Median property (Apollonius): AB² + BC² = 2(BD² + AD²) [wait, that's the Median theorem]
+   ● Sum of squares of diagonals of rhombus = sum of squares of sides
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+3. CIRCLES — CHORD AND ARC THEOREMS
+   ● Inscribed angle theorem: inscribed angle = ½ × intercepted arc
+   ● Angles in the same arc are congruent (Theorem + Proof)
+   ● Central angle = intercepted arc
+   ● Cyclic quadrilateral: opposite angles supplementary (A + C = 180°, B + D = 180°)
+   ● Chord intersection theorem (inside): AE × EB = CE × ED
+   ● Tangent-Secant theorem (outside): PT² = PA × PB
+   ● Congruent chords ↔ equal arcs
+   ● Major arc and Minor arc: measures and relationship
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+4. CIRCLES — TANGENT THEOREMS
+   ● Tangent is perpendicular to radius at point of contact
+   ● Tangent segments from external point are congruent (PROOF every year)
+   ● Construction: tangent from external point to circle
+   ● Radius drawn to tangent point + distance = hypotenuse of right triangle
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+5. TRIGONOMETRY
+   ● Ratios: sin, cos, tan, cosec, sec, cot and their relationships
+   ● Fundamental identities: sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ
+   ● Proof: cot θ + tan θ = cosec θ · sec θ (asked in 2022, 2023, 2026)
+   ● Values of 30°, 45°, 60°, 90° angles
+   ● Finding one ratio given another (using identities)
+   ● Heights and Distances: angle of elevation, word problems
+   ● tan θ = height / distance formula application
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+6. COORDINATE GEOMETRY
+   ● Distance formula: d = √[(x₂-x₁)² + (y₂-y₁)²]
+   ● Slope of a line: m = (y₂-y₁) / (x₂-x₁) = tan θ
+   ● Midpoint formula: [(x₁+x₂)/2, (y₁+y₂)/2]
+   ● Section formula (internal division): P divides AB in ratio m:n
+   ● Collinearity of three points (area method or slope method)
+   ● Slope of X-axis = 0, slope of Y-axis = undefined
+   ● Centroid formula: [(x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3]
+   ● Condition for parallel lines: equal slopes
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+7. MENSURATION (3D — SURFACE AREA AND VOLUME)
+   ● Sphere: SA = 4πr², Volume = (4/3)πr³
+   ● Cylinder: CSA = 2πrh, TSA = 2πr(r+h), Volume = πr²h
+   ● Cone: CSA = πrl, TSA = π(r+l)r, Volume = (1/3)πr²h, slant height l = √(r²+h²)
+   ● Cube: Volume = side³, SA = 6·side²
+   ● Frustum (2026 asked): Volume, slant height
+   ● Converting solids: how many small ones fit in a larger one?
+   ● Area of sector: A = (θ/360°) × πr²
+   ● Area of circle: A = πr²
+   ● Shaded regions: square – inscribed circle, sector – triangle
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+8. GEOMETRIC CONSTRUCTIONS
+   ● Draw tangent to circle from external point (steps with compass)
+   ● Divide segment in given ratio
+   ● Tangent at a given point on circle using centre
+   [Appeared: Every year — guaranteed 2–3 marks]
+
+9. ANGLE BISECTOR THEOREM (Proof/Application)
+   ● In ΔABC, ray BD bisects ∠ABC → AB/BC = AD/DC
+   ● Used in proving results with parallel lines
+   [Appeared: 2019, 2022, 2023, 2024, 2025]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★ HIGH CHANCE CONCEPTS (Appeared 4–5 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10. APOLLONIUS THEOREM (Median length)
+    ● In ΔABC, M is midpoint of BC: AB² + AC² = 2(AM² + BM²)
+    ● Finding length of median given other sides
+    [Appeared: 2019, 2020, 2023, 2024, 2025]
+
+11. SPECIAL RIGHT TRIANGLES
+    ● 30-60-90 triangle ratios: 1 : √3 : 2
+    ● 45-45-90 triangle ratios: 1 : 1 : √2
+    ● Finding diagonal of square given side
+    [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+12. TANGENT-SECANT ANGLE THEOREM (Angles formed outside circle)
+    ● External angle = ½|difference of arcs|
+    ● Chord-chord angle = ½(sum of arcs)
+    [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★ MEDIUM CHANCE CONCEPTS (Appeared 2–3 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+13. INCIRCLE PROOF
+    ● A(ΔABC) = s·r where s = semi-perimeter, r = inradius
+    [Appeared: 2019, 2020]
+
+14. COLLINEARITY USING AREA METHOD
+    ● Area of triangle = 0 → points are collinear
+    [Appeared: 2019, 2020, 2022, 2023]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+○ LOW CHANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+15. FRUSTUM (bucket-shaped solid)
+    [Appeared: 2026 — new/growing trend, keep on radar]
+
+
+══════════════════════════════════════════════════════════════════════════════════════════════
+                       SUBJECT 3: SCIENCE AND TECHNOLOGY PAPER 1
+                          (Physics + Chemistry) — 40 Marks
+══════════════════════════════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★★ MUST DO CONCEPTS (Appeared ALL 7 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. GRAVITATION (Chapter 1)
+   ● Newton's Universal Law of Gravitation (statement, formula F = Gm₁m₂/d²)
+   ● Acceleration due to gravity (g = GM/R²); Value of g on Earth = 9.8 m/s²
+   ● Weight vs Mass: Weight = mg (changes), Mass (constant)
+   ● Free fall: v = u + gt, s = ut + ½gt², v² = u² + 2gs (with u=0 for free fall)
+   ● Escape velocity: Ve = √(2GM/R)
+   ● Critical velocity (orbital velocity): Vc = √(GM/R+h)
+   ● Effect of changing mass or radius on g (numerical)
+   ● Weight at poles vs equator vs moon
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+2. PERIODIC CLASSIFICATION OF ELEMENTS (Chapter 2)
+   ● Dobereiner's Triads (law, example: Li-Na-K, arithmetic mean of atomic mass)
+   ● Mendeleev's Periodic Table: merits and demerits
+   ● Modern Periodic Table: periods (horizontal), groups (vertical)
+   ● Blocks: s-block (Groups 1,2), p-block (Groups 13–18), d-block (3–12), f-block (lanthanides/actinides)
+   ● Electronic configuration and position (period, group) of an element
+   ● Periodic trends: atomic radius (decreases left→right; increases top→bottom)
+   ● Valency, ionisation energy trends in periodic table
+   ● Elements in same group have same valency (Scientific Reason)
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+3. CHEMICAL REACTIONS AND EQUATIONS (Chapter 3)
+   ● Types: Combination, Decomposition, Displacement, Double Displacement
+   ● Identify type from given equation (asked as MCQ + short answer)
+   ● Balancing chemical equations
+   ● Oxidation and Reduction: definitions, identification in reactions
+   ● Exothermic and Endothermic reactions
+   ● Redox reactions: combined oxidation-reduction
+   ● Reactions of metals with oxygen, acids, water
+   ● Displacement series (reactivity series) of metals
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+4. CARBON COMPOUNDS AND HYDROCARBONS (Chapter 4)
+   ● Hydrocarbons: Alkanes (CnH₂ₙ₊₂), Alkenes (CnH₂ₙ), Alkynes (CnH₂ₙ₋₂)
+   ● IUPAC names: Methane, Ethane, Propane, Butane / Ethene, Ethyne / Methanol, Ethanol / Ethanoic acid
+   ● Structural formulae and electron dot structures
+   ● Functional groups: –OH (alcohols), –COOH (carboxylic acid), –CHO (aldehyde), –CO (ketone)
+   ● Homologous series: definition and features
+   ● Saturated vs Unsaturated hydrocarbons
+   ● Benzene molecular formula: C₆H₆ (2026 asked)
+   ● Carbon compounds used in daily life: edible oil, acetic acid, methanol
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+5. REFRACTION OF LIGHT AND LENSES (Chapter 6)
+   ● Laws of Refraction (Snell's Law): n = sin i / sin r
+   ● Refractive index of materials (water: 1.33, glass: 1.5, diamond: 2.42)
+   ● Critical angle and Total Internal Reflection
+   ● Prism: dispersion of white light, spectrum, VIBGYOR
+   ● Rainbow formation (refraction + dispersion + TIR)
+   ● Concave and Convex lenses: image formation table (all positions)
+   ● Power of lens: P = 1/f (in metres), unit = Dioptre (D)
+   ● Human Eye: structure, near point (25 cm), accommodation
+   ● Defects of vision: Myopia (nearsighted) → concave lens; Hyperopia → convex lens; Presbyopia
+   ● Mirage: Total Internal Reflection (2026)
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+6. SPACE MISSION AND SATELLITES (Chapter 9)
+   ● Types: Communication (INSAT/GSAT), Earth Observation (IRS), Weather, Navigation (NAVIC)
+   ● PSLV, GSLV (Indian launch vehicles)
+   ● Geostationary satellite: orbit height 35,780 km, time period = 24 hours
+   ● Geostationary not useful for polar regions (Scientific reason — asked multiple times)
+   ● Space debris: definition, management
+   ● Hubble telescope: 569 km above Earth
+   ● IRNSS / NavIC satellite
+   ● Student satellite (COEP): Swayam
+   ● Orbital period calculation (given height of orbit)
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★ HIGH CHANCE CONCEPTS (Appeared 4–6 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7. ELECTROMAGNETISM (Chapter 7 & 8)
+   ● Electric motor: principle (force on current-carrying conductor in magnetic field), working, diagram
+   ● Electric generator: principle (electromagnetic induction), working, diagram
+   ● Fleming's Left-Hand Rule (motor) and Right-Hand Rule (generator)
+   ● Solenoid: definition, diagram, properties
+   ● Resistance, Ohm's Law: V = IR
+   ● Power: P = VI = I²R = V²/R; Energy = Pt; Unit = joule/kWh
+   ● Series vs parallel circuits
+   ● Nichrome: used in heaters/irons (high resistance alloy) — Scientific reason
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026 — almost all years]
+
+8. HEAT (Chapter 5)
+   ● Specific heat capacity: Q = mcΔT
+   ● Calorimetry: Principle of Heat Exchange (Heat lost = Heat gained)
+   ● Temperature-time graph: change of state (plateau at 0°C and 100°C)
+   ● Hope's Apparatus: water density maximum at 4°C — anomalous expansion
+   ● Relative humidity and humidity
+   ● Latent heat concept
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+9. METALLURGY (Chapter 8)
+   ● Alloys: definition, examples (bronze, brass, steel), Nichrome
+   ● Methods of extraction: concentration (Froth Flotation, Hydraulic, Magnetic, Wilfley table)
+   ● Corrosion and prevention: galvanizing (zinc coating), tinning, anodization
+   ● Electroplating: gold/silver plating
+   ● Aluminium extraction: ore = Bauxite; electrolysis of alumina
+   ● Reactivity series of metals (most to least reactive)
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★ MEDIUM CHANCE CONCEPTS (Appeared 2–3 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10. IONIC COMPOUNDS
+    ● Properties of ionic compounds
+    ● Why NaCl is an ionic compound
+    [Appeared: 2023, 2024, 2026]
+
+11. SIMPLE MICROSCOPE AND COMPOUND MICROSCOPE
+    ● Used for watch repairs (Simple); observing minute objects (Compound)
+    ● Lens used: Convex
+    [Appeared: 2020, 2022, 2023, 2024]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+○ LOW CHANCE (Appeared 1 year only)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+12. HYDROGENATION OF VEGETABLE OIL
+    ● Nickel catalyst → vegetable oil to Vanaspati ghee
+    [Appeared: 2026]
+
+13. OXIDATION-REDUCTION in context of 2NaOH + H₂SO₄
+    ● Balancing and verifying balanced equation
+    [Appeared: 2026]
+
+
+══════════════════════════════════════════════════════════════════════════════════════════════
+                       SUBJECT 4: SCIENCE AND TECHNOLOGY PAPER 2
+                              (Biology) — 40 Marks
+══════════════════════════════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★★ MUST DO CONCEPTS (Appeared ALL 7 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. CELL DIVISION (Chapter 2)
+   ● Mitosis: 4 stages of Karyokinesis — Prophase, Metaphase, Anaphase, Telophase
+   ● Somatic cells and stem cells divide by Mitosis
+   ● Meiosis: occurs during gamete formation (in reproductive organs)
+   ● Structure of chromosome: centromere, p-arm, q-arm, chromatid
+   ● Spindle fibres appear during: Metaphase stage
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+2. HEREDITY AND VARIATION / DNA (Chapter 3)
+   ● Central Dogma: DNA → mRNA → Protein (transcription then translation)
+   ● Transcription: DNA to mRNA
+   ● Translation: mRNA to Protein (using codons = triplet codons)
+   ● Mutation: sudden change in nucleotide position (minor change)
+   ● DNA Fingerprinting: uses, significance
+   ● Gender determination: Female = 44+XX, Male = 44+XY
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+3. REPRODUCTION (Chapter 1)
+   ● Asexual reproduction: Binary fission (amoeba, bacteria), Multiple fission, Budding (yeast, Hydra),
+     Fragmentation, Regeneration (planaria, starfish)
+   ● Sexual reproduction: involves gamete formation (egg + sperm)
+   ● Human Reproductive System:
+     → Male: testes (sperm production by meiosis), vas deferens, ejaculatory duct
+     → Female: ovaries, fallopian tube, uterus, endometrium
+   ● Menstrual cycle: 28 days, ovulation on day 14
+   ● Fertilization: IVF, Sperm Bank (assisted reproduction)
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+4. ANIMAL CLASSIFICATION (Chapter 9)
+   ● Phyla: Porifera, Cnidaria, Platyhelminthes, Nematoda/Aschelminthes, Annelida, Arthropoda, Mollusca, Echinodermata
+   ● Chordates: Cyclostomata, Pisces, Amphibia, Reptilia, Aves, Mammalia
+   ● Key identifications:
+     → Earthworm: Annelida | Cockroach: Arthropoda (exoskeleton = chitin, bilateral symmetry)
+     → Tapeworm: Platyhelminthes | Roundworm: Nematoda (pseudocoelom)
+     → Bat: Mammalia | Snake: Reptilia (cold-blooded) | Duck-billed platypus: Mammalia (connecting link)
+     → Starfish: Echinodermata (tube feet) | Peripatus: connecting link Annelida-Arthropoda
+   ● Cold-blooded vs warm-blooded (tortoise vs amphibia distinction)
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+5. BIOTECHNOLOGY (Chapter 7)
+   ● Definition of Biotechnology
+   ● Commercial applications: cheese production (Rennet enzyme), antibiotics, insulin (for diabetes)
+   ● Biofertilizers: Rhizobium (nitrogen-fixing), examples of bacteria
+   ● Genetically Modified (GM) Crops: definition, examples (Bt cotton)
+   ● Microbial enzymes vs chemical catalysts in industry
+   ● Biofuels (biogas, bioethanol from biomass)
+   ● Ethanol mixed with petrol/diesel — benefits
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+6. DISASTER MANAGEMENT (Chapter 10)
+   ● Types: Natural (earthquake, flood, cyclone, tsunami, volcanic) vs Man-made (leakage of gas, building collapse)
+   ● NDRF: National Disaster Response Force (est. 2005), headquarters in Delhi, 12 battalions
+   ● Objectives of disaster management (4–6 points)
+   ● First Aid box contents: 6 materials
+   ● Mock drill importance
+   ● Post-disaster management steps
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★ HIGH CHANCE CONCEPTS (Appeared 4–6 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7. ENERGY SOURCES (Chapter 4)
+   ● Renewable: Solar, Wind, Hydroelectric, Biomass (Biogas, Biofuels)
+   ● Non-Renewable: Coal (thermal power), Natural gas, Nuclear (fission)
+   ● Hydroelectric (Koyna dam: 1960 MW), Tarapur: nuclear power in Maharashtra
+   ● Advantages of hydroelectric: renewable, no pollution, eco-friendly
+   ● Problems with thermal power: air pollution, ash, non-renewable
+   ● Nuclear fission vs fusion; nuclear power not environment-friendly (Scientific reason)
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+8. EVOLUTION (Chapter 8)
+   ● Darwin's Theory: Natural Selection (survival of fittest)
+   ● Objections against Darwin's theory
+   ● Lamarck's Theory: use and disuse of organs, inheritance of acquired characters (examples: neck of giraffe)
+   ● Evidence for evolution: Fossil record, Anatomical (homologous and analogous organs), Vestigial organs
+   ● Vestigial organs in humans: appendix, tail-bone, ear muscles
+   ● Connecting links: Duck-billed platypus (Reptilia-Mammalia), Peripatus (Annelida-Arthropoda), Lungfish
+   ● Carbon dating: used to determine age of fossils
+   [Appeared: 2020, 2022, 2023, 2024, 2025, 2026]
+
+9. BIODIVERSITY AND CONSERVATION (Chapter 6)
+   ● Threatened species categories: Endangered, Vulnerable, Rare, Indeterminate
+   ● Red List: IUCN; pages — extinct species (dark), endangered (red)
+   ● World Biodiversity Day: May 22
+   ● Conservation methods: in-situ (Wildlife sanctuaries, National Parks), ex-situ (zoos, gene banks)
+   ● Forest Conservation Act 1980; Wildlife Protection Act 1972
+   ● Indian examples: Giant squirrel (Vulnerable), Asiatic lion (Western Ghats)
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025]
+
+10. ECOSYSTEM AND FOOD CHAIN
+    ● Food chain example: Grass → Grasshopper → Frog → Snake → Eagle
+    ● Trophic levels: Producer, Primary consumer, Secondary, Tertiary, Apex consumer
+    ● Autotrophic plants at producer level
+    ● Effect on ecosystem if one link is removed (asked as reasoning question)
+    [Appeared: 2019, 2020, 2022, 2023, 2025, 2026]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★ MEDIUM CHANCE CONCEPTS (Appeared 2–3 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+11. HEALTH AND DISEASES
+    ● Social health: stress management, addiction, factors affecting social health
+    ● Cyber crimes, selfie addiction, tobacco/alcohol addiction problems
+    ● Cybercrime: Maharashtra first state to start separate cyber crime unit
+    [Appeared: 2020, 2022, 2023, 2024, 2025, 2026]
+
+12. TISSUE CULTURE / STEM CELLS
+    ● Stem cells: definition, uses (4 uses asked)
+    ● Tissue culture process (flow chart)
+    ● Cloned sheep: Dolly (born in Scotland)
+    [Appeared: 2022, 2023, 2025]
+
+13. RESPIRATION (AEROBIC AND ANAEROBIC)
+    ● Aerobic respiration of glucose: 38 ATP + CO₂ + H₂O
+    ● Anaerobic respiration: in some plants and animals during stress
+    ● Lactic acid fermentation in muscles (why tired after exercise)
+    [Appeared: 2020, 2022, 2025]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+○ LOW CHANCE (Appeared 1 year only)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+14. BODY SYMMETRY (BILATERAL, RADIAL)
+    ● Identifying type of symmetry from pictures
+    [Appeared: 2025, 2026]
+
+15. VITAMINS (Types, Solubility)
+    ● Fat-soluble (A, D, E, K) vs Water-soluble (B, C)
+    [Appeared: 2024 only as detailed question]
+
+16. OIL SPILLS AND HYDROCARBONOCLASTIC BACTERIA (HCB)
+    ● Pseudomonas spp., Alcanivorax borkumensis
+    ● Used in bioremediation of oil spills
+    [Appeared: 2020, 2024]
+
+
+══════════════════════════════════════════════════════════════════════════════════════════════
+                    SUBJECT 5: HISTORY AND POLITICAL SCIENCE
+══════════════════════════════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★★ MUST DO — HISTORY PORTION (Every Year)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. HISTORIOGRAPHY (Types of Historical Writing)
+   ● Colonial Historiography: written by British to justify colonialism
+   ● Orientalist Historiography: Friedrich Max Muller (India as spiritual civilization)
+   ● Nationalist Historiography: written to inspire freedom; Bal Gangadhar Tilak, V.K. Rajwade
+   ● Marxist Historiography: Karl Marx — "Class Struggle"; Das Kapital; history = economic forces
+   ● Subaltern Historiography: history of oppressed and marginalized
+   ● Feminist Historiography: women's perspective; Tarabai Shinde ("Stri-Purush Tulana")
+   ● KEY SCHOLARS (MCQ / Wrong Pair questions every year):
+     → Herodotus (Greece): "The Histories" (Father of History)
+     → Leopold von Ranke: "The Theory and Practice of History"
+     → Georg Wilhelm Hegel: "Reason in History"
+     → Karl Marx: "Das Kapital"; "Primitive Communism to Slavery" = Marxist
+     → René Descartes: "Discourse on the Method"
+     → Michel Foucault: "Archaeology of Knowledge"
+     → Voltaire: Founder of Modern Historiography (asked EVERY YEAR)
+   [Appeared: All 7 years]
+
+2. SOURCES OF HISTORY
+   ● Sohagaura Copper Plate: from Mauryan period, Brahmi script, indicates a granary, from Gorakhpur
+     (asked in 2022 and 2026)
+   ● Bakhar: type of Marathi historical document
+     → Types: Sabhasad Bakhar, Chitnis Bakhar etc.
+   ● Newspapers as sources: James Augustus Hickey (first English newspaper in India = Bengal Gazette/
+     Hickey's Bengal Gazette); Balshastri Jambhekar (Darpan); Bal Gangadhar Tilak (Kesari)
+     Krishnarao Bhalekar (Deenbandhu); Bhau Mahajan (Prabhakar)
+   ● First museum in India: Indian Museum at Kolkata
+   ● Earliest museum in world: found in excavation of city of Ur
+   [Appeared: All 7 years in some form]
+
+3. HERITAGE AND MUSEUMS
+   ● UNESCO World Heritage Sites: announced by UNESCO (Scientific Reason type question)
+   ● World Heritage Sites in India: Kaziranga National Park (1987), Western Ghats (2012)
+   ● Nehru Memorial Museum and Library: Delhi
+   ● National Library: Kolkata
+   ● Library of Asiatic Society: Mumbai (Note: wrongly placed in Pune = common wrong-pair trap)
+   ● Louvre Museum: France — contains Mona Lisa by Leonardo da Vinci
+   ● KEY: Conservation of heritage sites — who does it, why trained persons are needed
+   [Appeared: All 7 years]
+
+4. MEDIA — NEWSPAPERS, TV, RADIO
+   ● Television: Most popular medium (Scientific Reason every year)
+   ● Doordarshan: Inauguration → Delhi → then Colour TV introduced
+   ● Akashwani (AIR): History; Cricket commentary by Bal J. Pandit
+   ● Role of newspapers in freedom struggle
+   ● Bharat Ek Khoj: Doordarshan serial based on "Discovery of India" by Nehru;
+     Directed by Shyam Benegal; narrator acted by Roshan Seth
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+5. FOLK ARTS AND CULTURE
+   ● Dashavatara: Folk theatre of Konkan and Goa; 10 incarnations of Vishnu; wooden masks;
+     started by Shyamji Naik Kale; Vishnudas Bhave → pioneer of Marathi theatre
+     (Passage reading question appeared in 2020 and 2024)
+   ● Bharud: Composed by Saint Eknath; popular in Maharashtra
+   ● Keertan: Saint Namdev; First Keertankar in Maharashtra = Saint Namdev
+   ● Powada: historical ballad in Maharashtra
+   [Appeared: 2019, 2020, 2022, 2023, 2024, 2025, 2026]
+
+6. SPORTS HISTORY
+   ● Major Dhyan Chand:
+     → "Wizard of Hockey"; Captain of India hockey team
+     → Gold medals: 1928, 1932, 1936 (Berlin Olympics — captain)
+     → Padmabhushan: 1956
+     → 29th August = National Sports Day (his birthday)
+     [Appeared: 2023, 2024, 2025 — passage/paragraph question]
+   ● Olympic Games: Originated in ancient Greece (Olympia); first standardised by Greeks
+   ● Khashaba Jadhav: Football connection = WRONG; he was in wrestling
+   ● Balambhat Deodhar: Mallakhamb
+   [Appeared: 2019, 2022, 2023, 2024, 2025, 2026]
+
+7. TOURISM
+   ● Types of tourism: religious, adventure, cultural, eco-tourism, medical tourism
+   ● Professional opportunities in tourism and hospitality
+   ● Thomas Cook: established first travel agency
+   ● Eco-tourism development in Brazil and India
+   [Appeared: All years]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★★ MUST DO — POLITICAL SCIENCE PORTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8. DEMOCRACY
+   ● Essence of democracy: Universal Adult Franchise (asked EVERY YEAR as MCQ)
+   ● Challenges: Deepening the roots of democracy (asked every year as MCQ option)
+   ● Corruption, criminalisation of politics
+   ● 73rd and 74th Amendment: Constitutional status to local self-governing bodies
+   ● Role of Parliament: can change Constitution without altering basic structure
+   [Appeared: All 7 years]
+
+9. ELECTORAL PROCESS
+   ● Process: Establishment of Constituencies → Filing nominations → Campaigning →
+     Voting → Counting → Results → Resolution of disputes
+   ● Election Commission: conducts elections; re-election in special circumstances
+   ● State government does NOT decide election stages (state decides WHEN, not HOW)
+   ● Norms for recognition as national party
+   [Appeared: All 7 years]
+
+10. SOCIAL MOVEMENTS AND ISSUES
+    ● Farmers' movement: main demand = right price for agricultural products
+    ● Women's movement: Dowry Prohibition Act, Right to Education Act
+    ● Workers' movement: Trade Union Act
+    ● Water Revolution vs Green Revolution vs White Revolution (dairy production)
+    ● Consumer Protection Act: 1986
+    ● Right to Information Act (RTI): reduces secrecy in government
+    ● Right to Information actually DECREASED secrecy (key True/False trick)
+    [Appeared: All years]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★ HIGH CHANCE — History (4–5 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+11. ARCHAEOLOGY AND ARCHITECTURE
+    ● Archaeological Survey of India: first Director-General = Alexander Cunningham
+    ● Islamic Architecture in India: characteristics and examples
+    ● Mathura School of Art: Kushana period
+    ● Chitrakathi: tribal art on verge of extinction
+    [Appeared: 2022, 2024, 2026]
+
+12. LIBRARIES AND ARCHIVES (Q5 — Long Answer)
+    ● Library management importance (questions asked every year)
+    ● Bharatiya Samskruti Kosh; Bharatvarshiya Prachin Aitihasik Kosh (1932)
+    ● Research journals, informative pamphlets published by archives
+    [Appeared: 2019, 2022, 2023, 2024, 2025]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★ MEDIUM CHANCE — History (2–3 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+13. MARATHI THEATRE
+    ● Vishnudas Bhave: pioneer of Marathi theatre
+    ● Notable plays: Ekach Pyala (Ram Ganesh Gadkari, NOT Annasaheb Kirloskar)
+    ● Natasamrat: Vijay Tendulkar; Tilak ani Agarkar: Vishram Bedekar
+    [Appeared: 2019, 2022, 2023, 2024]
+
+14. APPLIED HISTORY
+    ● How history connects to modern professional fields: arts, film, archaeology, museums
+    ● Foucault's "Archaeology of Knowledge" — his method
+    [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+○ LOW CHANCE — History/Pol.Sc. (1 year only)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+15. COALITION POLITICS
+    ● Leads to instability (True/False with reason)
+    [Appeared: 2024, 2025, 2026]
+
+16. PROVISIONS FOR MINORITIES
+    [Appeared: 2025 only as short answer]
+
+17. TRIBAL UPRISINGS (Pre-independence)
+    ● Concept map: tribal revolts and their locations
+    [Appeared: 2026]
+
+
+══════════════════════════════════════════════════════════════════════════════════════════════
+                               SUBJECT 6: GEOGRAPHY
+                     (India and Brazil Comparative Study) — 40 Marks
+══════════════════════════════════════════════════════════════════════════════════════════════
+NOTE: Geography papers available from 2022–2026 (5 years of data)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★★ MUST DO CONCEPTS (Appeared ALL 5 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. INDIA — LOCATION AND EXTENT
+   ● India lies in Northern and Eastern hemispheres
+   ● Latitudinal extent: 8°4'N to 37°6'N; Longitudinal extent: 68°7'E to 97°25'E
+   ● Indian Standard Time (IST): 82°30'E longitude
+   ● India-Brazil government type: Republic
+   ● Tropic of Cancer passes through India; Tropic of Capricorn through Brazil
+   ● India's East-West distance: ~2933 km; North-South: ~3214 km
+   ● Southernmost point of India: Indira Point (Kanyakumari is southernmost city)
+   ● Sea to West of India: Arabian Sea; East: Bay of Bengal
+   ● Himalayas block cold winds from north
+   [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+2. INDIA — VEGETATION AND CLIMATE
+   ● Types: Tropical Evergreen, Tropical Deciduous, Thorny/Dry, Himalayan
+   ● Deciduous forests in India (Scientific Reason type)
+   ● Vegetation scarce in high altitudes of Himalayas (Scientific Reason)
+   ● Monsoon: SW Monsoon (June–Sep), NE Monsoon (Oct–Dec) — India also gets NE monsoon rainfall
+   ● Himalayan rivers are perennial (Scientific Reason — glaciers/snowmelt)
+   ● Factors affecting vegetation: rainfall, soil, altitude, temperature
+   [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+3. INDIA — POPULATION AND SETTLEMENTS
+   ● India ranks 2nd in world population; high proportion of youth
+   ● High density states: UP, Bihar (North India)
+   ● Factors for concentration of settlements: availability of water, plain region, fertile land, proximity to sea
+   ● Factors for sparse settlements: unfavourable climate
+   ● India's sex ratio, literacy rate trends (graph-based questions)
+   ● Most urbanised state: Goa
+   [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+4. BRAZIL — PHYSICAL FEATURES AND LOCATION
+   ● Brazil area rank in world: 5th
+   ● Brazil's population rank in South America: most populated
+   ● Highest peak in Brazil: Pico de Neblina
+   ● Major river: Amazon River (and its tributaries: Purus, Paru, Juruika; NOT Parana)
+   ● Sao Francisco River → terminates in Atlantic Ocean
+   ● Pantanal: swampy area (anacondas, pink dolphins, condors)
+   ● Marajo Island (Brazil); Coastal states: Rio de Janeiro, Sao Paulo, Parana, Bahia
+   ● Most common transport in Brazil: Roadways
+   ● Trans-Amazonian Highway: major highway in Brazil
+   [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+5. BRAZIL — CLIMATE AND VEGETATION
+   ● Evergreen Rain Forest (Amazon): largest in world; releases maximum oxygen
+   ● Trade winds cause rainfall on eastern coast of Brazil
+   ● Thorny bush-type vegetation: in Nordeste/Sertão (rainshadow region = "Polygono das Sêcas")
+   ● Brazil and India both have developing type economies
+   ● Brazil is covered mainly by Highlands
+   ● Popular sport of Brazil: Football (Soccer)
+   [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+6. BRAZIL — POPULATION AND SETTLEMENTS
+   ● Majority of population concentrated in eastern coastal areas (Scientific Reason)
+   ● Amazon river basin: sparse settlements (Scientific Reason — unfavourable climate, dense forest)
+   ● North-Eastern Brazil: sparse population (Scientific Reason — drought/unfavourable climate)
+   ● Brazil sex ratio is high (True/False — be careful here)
+   ● Urban population % of Brazil has been increasing
+   ● Manaus: port on confluence of Negro and Amazon rivers
+   [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+7. INDIA-BRAZIL ECONOMIC COMPARISON (Graph-Based)
+   ● Primary, Secondary, Tertiary sectors: contribution to GDP + % of population engaged
+   ● India's economy: large % in primary sector; Brazil's economy: more service/tertiary
+   ● Life expectancy trends (line graphs and bar graphs)
+   ● Literacy rate trends (India): graph analysis, decade-wise changes
+   ● Both have mixed economies
+   ● India's per capita income less than Brazil due to: massive population
+   [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+8. MAP WORK (INDIA) — Every Year
+   ● Common marks asked:
+     → Lakshadweep Islands (coral islands), Kanyakumari, Chilka Lake
+     → Tropic of Cancer, IST meridian (82.5°E)
+     → Cities: Chennai, Mumbai (ports), Kolkata
+     → Rivers: Kaveri, Manas (tributary of Brahmaputra), Ganga
+     → Cold Desert (Ladakh), Heavy rainfall region (Western Ghats, Meghalaya)
+     → High density of population in North (UP region)
+   [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+9. MAP WORK (BRAZIL) — Every Year
+   ● Common marks asked:
+     → Pico de Neblina (highest peak), Sao Francisco River, Marajo Island
+     → Capital of Brazil: Brasilia
+     → Rio de Janeiro, Sao Paulo (coastal states)
+     → Thorny shrubs (Nordeste), Evergreen forest (Amazon basin)
+     → River Paraguay, River Negro-Amazon confluence (Manaus)
+     → States with lowest urban population
+   [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+10. GRAPH WORK — DRAW A BAR GRAPH / LINE GRAPH
+    ● Given data: draw graph and answer 3 questions about it
+    ● Topics: literacy rate (India), urban population (India/Brazil), life expectancy, tourism
+    ● Always read axis labels carefully; decade-wise comparison questions
+    [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★ HIGH CHANCE CONCEPTS (Appeared 3–4 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+11. ECO-TOURISM
+    ● Why eco-tourism is developed more in Brazil (Scientific Reason)
+    ● Tourism as invisible trade
+    ● Percentage of population engaged in tourism (India vs Brazil comparison graph)
+    [Appeared: 2022, 2023, 2024, 2025]
+
+12. AGRICULTURE IN INDIA
+    ● Main type: subsistence / mixed farming
+    ● Fishing plays important role in India's economy (Scientific Reason)
+    ● Deciduous forests and their timber (teak, sal)
+    [Appeared: 2022, 2023, 2024, 2025]
+
+13. FIELD VISIT
+    ● Items to carry: Questionnaire (NOT chair/blackboard)
+    ● Preparations before going on a field visit
+    ● Purpose: collect data, observe, survey
+    [Appeared: 2022, 2023, 2024, 2025, 2026]
+
+14. ENVIRONMENTAL ISSUES (INDIA AND BRAZIL)
+    ● Deforestation in Amazon, industrial pollution in India
+    ● Conservation efforts
+    [Appeared: 2023, 2024, 2025, 2026]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★ MEDIUM CHANCE CONCEPTS (Appeared 2 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+15. TROPICAL CYCLONES (BRAZIL)
+    ● Tropical cyclones occur RARELY in Brazil (Scientific Reason)
+    ● Warm water offshore required; Brazil's coast is mostly calm
+    [Appeared: 2023, 2024, 2025]
+
+16. WATERWAYS (BRAZIL)
+    ● Waterways NOT developed in Brazil despite Amazon river (Scientific Reason)
+    ● Sunken banks, variable water levels
+    [Appeared: 2025]
+
+17. SNOWFALL IN BRAZIL
+    ● Snowfall doesn't ALWAYS occur in Brazil (Scientific Reason)
+    ● Only some southern high-altitude areas get snowfall
+    [Appeared: 2026]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+○ LOW CHANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+18. CONSERVATION OF HISTORICAL PLACES IN GEOGRAPHY CONTEXT
+    [Appeared: 2026]
+
+19. MINING IN BRAZIL / INDIA
+    ● Brazil: limitations on mining in interior parts (Environmental concerns)
+    ● India: Mining patterns
+    [Appeared: 2022, 2023]
+
+
+══════════════════════════════════════════════════════════════════════════════════════════════
+                               SUBJECT 7: ENGLISH (KUMARBHARATI)
+══════════════════════════════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★★ MUST DO CONCEPTS (Appeared ALL 7 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SECTION I: LANGUAGE STUDY (Grammar) — 20 marks — ALL grammar below repeated every year
+
+1. REPORTED SPEECH (Indirect Speech)
+   ● Direct → Indirect: statements, questions, imperatives
+   ● Tense backshift rules, pronoun changes
+   [Appeared: ALL years]
+
+2. VOICE CHANGE (Active ↔ Passive)
+   ● Active to Passive and Passive to Active
+   [Appeared: ALL years]
+
+3. TENSE TRANSFORMATION
+   ● Simple Present → Present Perfect, Past, etc.
+   ● "Rewrite the sentence using Present Perfect Tense"
+   [Appeared: ALL years]
+
+4. DEGREE OF COMPARISON
+   ● Positive, Comparative, Superlative (three-way conversion)
+   ● "The Nobel Prize is one of the greatest honours" → convert to positive/comparative
+   [Appeared: ALL years]
+
+5. MODAL AUXILIARY VERBS
+   ● Identify modal verb and state its function (must, should, can, might, will)
+   [Appeared: ALL years]
+
+6. CLAUSES AND SENTENCES
+   ● Identify type of clause (noun clause, adjective clause, adverb clause)
+   ● Simple, Compound, Complex sentence identification
+   [Appeared: ALL years]
+
+7. IDIOMS / PHRASES — USE IN A SENTENCE
+   ● Make a meaningful sentence using a given phrase/idiom
+   ● Examples: "to look into", "to take up"
+   [Appeared: ALL years]
+
+8. SPOT THE ERROR / REWRITE (CORRECT FORM)
+   ● Find grammatical error and correct it
+   ● "Rewrite it beginning with..." (passive/transformed)
+   [Appeared: ALL years]
+
+9. WORD CHAIN / WORD BUILDING
+   ● Word chain of verbs/nouns: e.g., write → e___, ___
+   [Appeared: 2019, 2022]
+
+SECTION II: READING COMPREHENSION (Textual Passages)
+— 2 passages × 10 marks each = 20 marks EVERY year
+
+10. READING COMPREHENSION SKILLS
+    ● Multiple choice activities (A1 — Fill/Complete from passage)
+    ● Answer in one word (B1 activity)
+    ● Complete a table/web-chart/concept map
+    ● Find similar-meaning words (synonyms) from passage
+    ● One grammar activity from the passage (indirect speech, passive, etc.)
+    ● A5-type: personal opinion/value-based question
+    [Appeared: ALL 7 years — this section is FIXED FORMAT]
+
+11. VOCABULARY
+    ● Find synonyms from passage
+    ● Find antonyms
+    ● Find words with similar meaning
+    [Appeared: ALL years]
+
+SECTION III: WRITING SKILLS — 20 marks
+
+12. SUMMARY WRITING (PRECIS)
+    ● Write a summary of a given passage in 1/3 of its words
+    [Appeared: ALL years]
+
+13. LETTER WRITING
+    ● Informal letter: to a friend/relative (personal topics)
+    ● Formal letter: complaint letter, letter to editor, request letter
+    [Appeared: ALL years]
+
+14. NOTICE WRITING / MESSAGE WRITING
+    ● Format: School notice / club notice / message slip
+    [Appeared: ALL years]
+
+SECTION IV: TEXTBOOK POEMS AND PROSE
+
+15. POETRY APPRECIATION (from textbook)
+    ● Theme/central idea of the poem
+    ● Identify poetic devices (rhyme scheme, alliteration, metaphor)
+    ● Appreciate any two lines from the poem (personal response)
+    [Appeared: ALL years]
+
+16. PROSE COMPREHENSION (TEXTBOOK PASSAGES)
+    ● Based on prose chapters in textbook
+    ● Short answer questions based on story/essay
+    ● Character sketch or speech activity
+    [Appeared: ALL years]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★★ HIGH CHANCE (Appeared 4–5 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+17. PARTICIPLE AND INFINITIVE
+    ● Identify past participle / infinitive in a sentence
+    [Appeared: 2019, 2020, 2022, 2023]
+
+18. PUNCTUATION
+    ● Add correct punctuation marks to a given unpunctuated sentence
+    [Appeared: 2019, 2022, 2024]
+
+19. FIND HIDDEN WORDS
+    ● Find 2 hidden words of minimum 4 letters in a given word
+    [Appeared: 2019, 2020]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+★ MEDIUM CHANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+20. PAST PARTICIPLES WHERE LAST LETTER IS DOUBLED
+    ● Examples: planning → planned, running → ran, etc.
+    [Appeared: 2019]
+
+21. ARTICLE WRITING / BLOG WRITING
+    ● Write a short article/blog on a given topic
+    [Appeared: 2022, 2023, 2024]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+○ LOW CHANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+22. DIALOGUE WRITING
+    [Appeared: occasional]
+
+23. SPEECH WRITING
+    [Appeared: 2022, 2024]
+
+
+══════════════════════════════════════════════════════════════════════════════════════════════
+                           RAPID REVISION MASTER CHEAT SHEET
+                         (THE ABSOLUTE NON-NEGOTIABLES)
+══════════════════════════════════════════════════════════════════════════════════════════════
+
+If you have VERY LIMITED TIME, focus ONLY on these items — they appear in almost every single year:
+
+ALGEBRA (Maths 1):
+  ✓ AP: nth term and Sum formulas + 2-3 word problems
+  ✓ Quadratic: factorisation + formula method + discriminant + word problem
+  ✓ Simultaneous Eq: Cramer's rule + graphical method + word problem
+  ✓ Probability: coins + dice + cards + 2-digit number problems
+  ✓ Statistics: mean (direct + assumed mean) + median + mode formulas
+  ✓ GST: CGST/SGST rates + ITC calculation + taxable value from total value
+  ✓ Shares: number of shares formula + rate of return
+
+GEOMETRY (Maths 2):
+  ✓ Pythagorean triplets (3,4,5 / 8,15,17 / 5,12,13 / 7,24,25)
+  ✓ Similarity: BPT + its converse + ratio of areas theorem
+  ✓ Circles: inscribed angle theorem + tangent-segment theorem (PROOF)
+  ✓ Trigonometry: sin²θ + cos²θ = 1 identity + height & distance word problem
+  ✓ Coordinate geometry: distance + midpoint + slope + section formula
+  ✓ Mensuration: sphere + cylinder + cone formulas
+  ✓ Construction: tangent from external point (compass + scale steps)
+
+SCIENCE 1 (Physics + Chemistry):
+  ✓ Newton's Law of Gravitation (formula + numericals)
+  ✓ Periodic table: Mendeleev's merits/demerits + modern table blocks + electron config
+  ✓ Chemical reactions: types + identification + balancing
+  ✓ Hydrocarbons: IUPAC names + structural formulas + alkane/alkene/alkyne
+  ✓ Lenses: power + image formation table + eye defects + correction
+  ✓ Satellites: geostationary height + types + launch vehicles (PSLV, GSLV)
+  ✓ Electric motor diagram + principle + Fleming's Left-Hand Rule
+
+SCIENCE 2 (Biology):
+  ✓ Mitosis: 4 stages (Prophase-Metaphase-Anaphase-Telophase) with descriptions
+  ✓ DNA Central Dogma: DNA → mRNA → Protein + mutation definition
+  ✓ Asexual reproduction types: binary fission, budding, fragmentation, regeneration + examples
+  ✓ Animal phyla identifications (Arthropoda = cockroach, Annelida = earthworm, etc.)
+  ✓ Darwin's theory + Lamarck's theory with examples
+  ✓ NDRF: established 2005, 12 divisions, headquarters Delhi
+  ✓ Energy sources: renewable vs non-renewable; Koyna dam = hydroelectric
+
+HISTORY:
+  ✓ Voltaire = Founder of Modern Historiography
+  ✓ Karl Marx = Marxist historiography; "Das Kapital"; "Class Struggle"
+  ✓ Sohagaura Copper Plate = Mauryan period, Brahmi script
+  ✓ Major Dhyan Chand: Wizard of Hockey, Berlin 1936 gold, National Sports Day = 29 Aug
+  ✓ Dashavatara: Konkan/Goa folk theatre, Vishnudas Bhave, 10 Vishnu incarnations
+  ✓ Bharud = Saint Eknath; Keertan = Saint Namdev
+  ✓ Bal Gangadhar Tilak = Kesari; Balshastri Jambhekar = Darpan; Bhau Mahajan = Prabhakar
+  ✓ Newspapers role in independence movement
+
+POLITICAL SCIENCE:
+  ✓ Essence of democracy = Universal Adult Franchise (MCQ answer: A)
+  ✓ Main demand of farmers' movement = right price for agricultural products
+  ✓ Consumer Protection Act = 1986
+  ✓ 73rd & 74th Amendment = local self-governing bodies
+  ✓ Election Commission holds re-elections in special circumstances = TRUE
+
+GEOGRAPHY:
+  ✓ India: Northern + Eastern hemispheres; IST = 82°30'E
+  ✓ Amazon River: largest in Brazil; Pico de Neblina = highest peak
+  ✓ Tropical cyclones occur rarely in Brazil (Scientific Reason: cool Falkland current)
+  ✓ Himalayan rivers are perennial (glaciers/snowmelt)
+  ✓ Most urbanised state in India = Goa
+  ✓ India + Brazil both = Republic; both = Developing economies
+  ✓ Capital of Brazil = Brasilia
+
+ENGLISH:
+  ✓ Direct → Indirect speech (statements, questions, imperatives)
+  ✓ Active → Passive voice
+  ✓ Degree of comparison (3-way conversion)
+  ✓ Letter format: informal (dear + love/yours) vs formal (respected + faithfully/sincerely)
+  ✓ Summary: 1/3 of original length, in your own words
+
+══════════════════════════════════════════════════════════════════════════════════════════════
+                               SCIENTIFIC REASONS MOST ASKED
+              (These short-answer questions appear almost every year in Science)
+══════════════════════════════════════════════════════════════════════════════════════════════
+
+SCIENCE 1 — Scientific Reasons:
+1. Atomic radius decreases from left to right in a period
+2. Elements in same group have same valency
+3. Atomic radius increases down a group
+4. For electric power transmission, copper or aluminium is used (low resistance)
+5. Stars twinkle but planets do not
+6. Geostationary satellites are not useful for polar regions
+7. Nichrome is used in electric heaters (high resistance, high melting point)
+8. Weight changes from place to place but mass remains constant
+9. Lemon/tamarind is used to clean copper vessels turned greenish (removes CuCO₃)
+10. Oil should be stored in airtight containers (prevents oxidation/rancidity)
+11. Ethanol is added to petrol to increase efficiency
+
+SCIENCE 2 — Scientific Reasons:
+1. Higher plants and animals sometimes perform anaerobic respiration
+2. Fission reaction must be controlled in nuclear power plants
+3. Flower is structural unit of sexual reproduction in plants
+4. Cockroach belongs to phylum Arthropoda (chitin exoskeleton, 6 legs, bilateral symmetry)
+5. Cell division is an important property of cells
+6. Hydroelectric/solar/wind energy are called renewable energies
+7. Though tortoise lives on land and water, it is NOT Amphibia (no metamorphosis, no moist skin)
+8. Popularity of probiotic products is increasing (helps gut bacteria)
+9. Farmers opting for organic farming (healthier, eco-friendly)
+10. Body temperature of reptiles is not constant (cold-blooded/ectothermic)
+11. Mother is NOT responsible for giving birth to a girl child (father gives X or Y)
+
+══════════════════════════════════════════════════════════════════════════════════════════════
+                                 DIAGRAMS TO PRACTISE
+              (Labelled diagrams asked in MCQ or long questions — must be perfect)
+══════════════════════════════════════════════════════════════════════════════════════════════
+
+SCIENCE 1:
+  □ Human Eye (labelled: lens, retina, cornea, optic nerve, iris)
+  □ Electric Motor (labelled: coil, magnet, brush, commutator, battery)
+  □ Electric Generator (labelled: coil, magnet, brush, slip ring, galvanometer)
+  □ Fleming's Left-Hand Rule (motor) and Right-Hand Rule (generator)
+  □ Temperature-Time graph (heating water through phase changes)
+  □ Hope's Apparatus (for anomalous expansion of water)
+  □ Solenoid (with current, magnetic field lines)
+  □ Image formation tables for Concave/Convex Lenses
+  □ Prism: Dispersion of white light (VIBGYOR)
+  □ Rainbow formation diagram
+
+SCIENCE 2:
+  □ Chromosome structure (centromere, p-arm, q-arm, chromatid)
+  □ Human Male Reproductive System
+  □ Human Female Reproductive System / Menstrual cycle
+  □ Stages of Mitosis (at least Prophase and Metaphase)
+  □ Food chain (Grass → Grasshopper → Frog → Snake → Eagle)
+  □ Hydroelectric power plant (labelled: dam wall, sluice gates, penstock, turbine, powerhouse)
+  □ DNA double helix structure (basic)
+  □ Flower structure (petals, stamens, pistil, sepal)
+
+GEOMETRY:
+  □ Tangent from external point (construction steps)
+  □ Circle with inscribed angle and central angle
+  □ Similar triangles (BPT setup)
+  □ Frustum / Cone / Cylinder diagrams for mensuration
+
+══════════════════════════════════════════════════════════════════════════════════════════════
+FILE ENDS HERE
+Compiled by: Analysis of 47 question papers (2019–2026) + Web Research on Maharashtra SSC Board
+══════════════════════════════════════════════════════════════════════════════════════════════

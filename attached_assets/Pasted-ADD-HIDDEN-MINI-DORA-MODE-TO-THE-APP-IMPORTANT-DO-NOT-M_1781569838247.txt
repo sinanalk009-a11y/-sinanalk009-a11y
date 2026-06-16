@@ -1,0 +1,535 @@
+ADD HIDDEN “MINI DORA MODE 🦆” TO THE APP
+
+IMPORTANT:
+
+DO NOT MODIFY OR BREAK ANY EXISTING FUNCTIONALITY.
+
+DO NOT CHANGE THE CURRENT APP DESIGN.
+
+DO NOT CHANGE THE CURRENT NAVIGATION.
+
+DO NOT CHANGE ANY STUDY FEATURES.
+
+DO NOT CHANGE AI FEATURES.
+
+DO NOT CHANGE PAPERS.
+
+DO NOT CHANGE PROGRESS TRACKING.
+
+DO NOT CHANGE ANALYTICS.
+
+DO NOT CHANGE READINESS CALCULATIONS.
+
+DO NOT CHANGE DATABASE STRUCTURE.
+
+DO NOT CHANGE ANY EXISTING USER FLOW.
+
+The app must remain exactly as it currently is.
+
+This feature is only a hidden special theme.
+
+⸻
+
+THEME NAME
+
+Mini Dora Mode 🦆
+
+⸻
+
+PASSCODE PROTECTION
+
+Settings → Themes → Mini Dora Mode 🦆
+
+When tapped:
+
+Show modal:
+
+Title:
+Mini Dora Mode 🦆
+
+Text:
+This is a special hidden theme.
+
+Enter Passcode
+
+Input:
+Passcode
+
+Buttons:
+Cancel
+Unlock
+
+Correct Passcode:
+
+746260910
+
+If incorrect:
+
+Incorrect Passcode
+
+Do not reveal the passcode anywhere else.
+
+Store securely.
+
+⸻
+
+FIRST TIME ACTIVATION SCREEN
+
+When Mini Dora Mode is enabled for the first time:
+
+Before entering the app, show a beautiful full-screen welcome page.
+
+Show only once when Mini Dora Mode is first enabled.
+
+If Mini Dora Mode is disabled and later enabled again, show the page again.
+
+⸻
+
+Page Design
+
+Background:
+Mini Dora theme colors
+
+Top:
+🦆
+
+Large Heading:
+
+Welcome Mini Dora 🦆
+
+Subheading:
+
+A special mode has been unlocked 💜
+
+Message:
+
+This mode was made specially for you.
+
+Everything you already love is still here.
+
+Just with a few familiar nicknames,
+a little extra motivation,
+and some special touches along the way ♥️
+
+Large Button:
+
+Let’s Go Barru ♥️
+
+Button Action:
+
+Close welcome screen
+Open Home Screen
+
+Animation:
+
+Fade In
+
+No flashy effects.
+
+⸻
+
+THEME PHILOSOPHY
+
+Mini Dora Mode must feel like:
+
+A professional SSC study app secretly customized by a boyfriend for his girlfriend.
+
+It should feel:
+
+Cute
+Warm
+Emotional
+Personal
+Premium
+
+NOT:
+
+Childish
+
+Cartoonish
+
+Anime themed
+
+Overly pink
+
+Overly flashy
+
+⸻
+
+EXACT COLOR PALETTE
+
+Background:
+#0F0B1A
+
+Secondary Background:
+#1A1328
+
+Cards:
+#24193A
+
+Primary Accent:
+#B388FF
+
+Secondary Accent:
+#D6BCFA
+
+Soft Pink Accent:
+#F9A8D4
+
+Success:
+#A7F3D0
+
+Primary Text:
+#FFFFFF
+
+Secondary Text:
+#D1D5DB
+
+Muted Text:
+#9CA3AF
+
+⸻
+
+CARD STYLING
+
+Keep all current layouts.
+
+Keep all card sizes.
+
+Keep all spacing.
+
+Only add:
+
+Softer corners
+
+Subtle purple glow
+
+Soft shadow
+
+No layout changes.
+
+⸻
+
+BUTTON STYLING
+
+Keep all current functionality.
+
+Apply:
+
+Rounded corners
+
+Purple gradient
+
+Subtle glow
+
+Smooth transitions
+
+No bounce
+
+No shake
+
+No spin
+
+⸻
+
+ALLOWED EMOJIS
+
+Only use:
+
+🦆 ♥️ 💜 🌸 🐢 ✨ 🥺 👑 🎉 😘 ❤️ 📚 📝 🎯 🌙
+
+Do not introduce additional emojis.
+
+⸻
+
+DYNAMIC TIME-BASED GREETINGS
+
+IMPORTANT:
+
+Do NOT hardcode greetings.
+
+Greetings must automatically change based on the device’s local time.
+
+Time ranges:
+
+05:00 AM - 11:59 AM
+Morning
+
+12:00 PM - 04:59 PM
+Afternoon
+
+05:00 PM - 08:59 PM
+Evening
+
+09:00 PM - 04:59 AM
+Night
+
+Randomly rotate available greetings within each time period.
+
+⸻
+
+MORNING GREETINGS
+
+Greeting 1:
+
+Good Morning Barru ♥️
+
+Today’s mission awaits 🌸
+
+Greeting 2:
+
+Good Morning Mini Dora 🦆
+
+Let’s collect some study treasures today ✨
+
+⸻
+
+AFTERNOON GREETINGS
+
+Greeting 1:
+
+Good Afternoon Barru ♥️
+
+Keep going, you’re doing great 🌸
+
+Greeting 2:
+
+Good Afternoon Mini Dora 🦆
+
+A few more study treasures await ✨
+
+⸻
+
+EVENING GREETINGS
+
+Greeting 1:
+
+Good Evening Barru ♥️
+
+Let’s finish today’s mission strong 🌸
+
+Greeting 2:
+
+Good Evening Mini Dora 🦆
+
+You’re closer to your goal than yesterday ✨
+
+⸻
+
+NIGHT GREETINGS
+
+Greeting 1:
+
+Good Night Barru ♥️
+
+You worked hard today 🌙
+
+Greeting 2:
+
+Good Night Turtle 🐢♥️
+
+Rest well and recharge for tomorrow ✨
+
+⸻
+
+HOME SCREEN SPECIAL CARD
+
+When Mini Dora Mode is active:
+
+Add a card at the top of Home Screen.
+
+Card Title:
+
+💜 Mini Dora Message
+
+Randomly rotate:
+
+Barru, drink water 💧♥️
+
+Mini Dora, stop overthinking 🦆😘
+
+Turtle, one chapter at a time 🐢🌸
+
+Use Mini Dora colors.
+
+Keep card professional.
+
+⸻
+
+MISSED STUDY DAY MESSAGES
+
+Randomly rotate.
+
+Message 1:
+
+Mini Dora 🦆 got distracted today.
+
+Let’s continue tomorrow 😘
+
+Message 2:
+
+Even turtles reach the finish line 🐢❤️
+
+Keep going.
+
+⸻
+
+SUCCESS MESSAGES
+
+Randomly rotate.
+
+Message 1:
+
+YAYYYY BARRUUUU ♥️🎉
+
+Message 2:
+
+Turtle unlocked genius mode 🐢👑
+
+⸻
+
+ACHIEVEMENTS
+
+When Mini Dora Mode is enabled, rename achievement display names.
+
+Achievement:
+
+🦆 Dora The Explorer
+
+Description:
+
+Complete all subjects
+
+⸻
+
+Achievement:
+
+♥️ Barru The Brilliant
+
+Description:
+
+Score 90%+
+
+⸻
+
+Achievement:
+
+🐢 Turtle Power
+
+Description:
+
+30-day streak
+
+⸻
+
+Achievement:
+
+🌸 Princess Of Persistence
+
+Description:
+
+100 study sessions
+
+⸻
+
+RANDOM MOTIVATIONAL MESSAGES
+
+Display in existing motivational locations.
+
+Randomly rotate:
+
+Barru, drink water 💧♥️
+
+Mini Dora, stop overthinking 🦆😘
+
+Turtle, one chapter at a time 🐢🌸
+
+⸻
+
+APP HEADER
+
+When Mini Dora Mode is active:
+
+Display a small 🦆 beside the app title in the header.
+
+Do not modify header layout.
+
+Only add the small duck icon.
+
+⸻
+
+ANIMATIONS
+
+Allowed:
+
+Fade In
+
+Fade Out
+
+Soft Scale
+
+Gentle Glow
+
+Smooth Transitions
+
+Not Allowed:
+
+Bounce
+
+Shake
+
+Flash
+
+Spin
+
+Confetti
+
+Heavy Motion
+
+⸻
+
+DO NOT CHANGE
+
+Navigation
+
+Tabs
+
+Question Banks
+
+PYQs
+
+Study Screens
+
+Analytics
+
+Readiness Score
+
+AI Tutor Functionality
+
+Progress Tracking
+
+Database
+
+Authentication
+
+Performance
+
+Current User Flow
+
+Any Existing Feature
+
+⸻
+
+FINAL GOAL
+
+Mini Dora Mode 🦆 should feel like a hidden premium theme.
+
+The app should remain a serious SSC preparation app.
+
+Only the tone, greetings, achievements, colors, and motivational content should become personalized.
+
+The user should immediately feel:
+
+“This app was made specifically for me.”
+
+while preserving the professional quality and functionality of the original application.

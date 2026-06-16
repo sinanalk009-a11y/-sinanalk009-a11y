@@ -123,7 +123,7 @@ function PaperContent({ paper }: { paper: AnyPaper }) {
           <div className="flex items-center gap-2 flex-wrap">
             <h1 className="text-lg font-bold" style={{ color: 'var(--text)' }}>{paper.subject}</h1>
             {paper.isPredicted && (
-              <span className="text-[10px] px-2 py-0.5 rounded-md font-bold" style={{ background: '#6366F133', color: '#6366F1' }}>⭐ PREDICTED 2027</span>
+              <span className="text-[10px] px-2 py-0.5 rounded-md font-bold" style={{ background: '#6366F133', color: '#6366F1' }}>⭐ PREDICTED 2026</span>
             )}
             {!paper.currentSyllabus && (
               <span className="text-[10px] px-2 py-0.5 rounded-md" style={{ background: '#F59E0B22', color: '#F59E0B' }}>Different Syllabus Era</span>

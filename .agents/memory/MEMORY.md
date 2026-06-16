@@ -1,0 +1,1 @@
+- [SSC Prep App Structure](ssc-prep-structure.md) — key import paths and component conventions for the ix:x SSC prep PWA

@@ -1,0 +1,262 @@
+ONBOARDING & BRANDING IMPROVEMENTS
+
+IMPORTANT:
+
+This section applies to the normal app UI, not only Mini Dora Mode.
+
+⸻
+
+REMOVE EXCESS INTRODUCTION SCREENS
+
+Current flow:
+
+Welcome Screen
+→ Multiple introduction/slideshow pages
+→ Quick Setup
+
+New flow:
+
+Welcome Screen
+→ Quick Setup
+
+Remove all intermediate onboarding slides that appear between Welcome Screen and Quick Setup.
+
+The app should feel faster and more premium.
+
+Do not remove Quick Setup.
+
+Do not remove Welcome Screen.
+
+Only remove the unnecessary promotional/introduction screens.
+
+⸻
+
+APP LOGO REQUIRED
+
+Create a proper app logo.
+
+Current app name:
+
+IX:X
+
+Design Requirements:
+
+Premium
+
+Minimal
+
+Modern
+
+Memorable
+
+Works in dark mode
+
+Works as app icon
+
+Works in header
+
+Works on splash screen
+
+⸻
+
+LOGO DESIGN
+
+Use:
+
+Rounded square glassmorphism container
+
+Inside:
+
+IX:X
+
+Typography:
+
+Bold
+
+Clean
+
+Modern
+
+High contrast
+
+No decorative fonts
+
+Glass Effect:
+
+Soft blur
+
+Soft transparency
+
+Purple glow
+
+Subtle reflection
+
+Premium appearance
+
+Do NOT use cartoon graphics.
+
+Do NOT use books.
+
+Do NOT use graduation caps.
+
+Do NOT use generic education icons.
+
+The logo should be recognizable from the IX:X text itself.
+
+⸻
+
+WELCOME SCREEN REDESIGN
+
+The Welcome Screen should become significantly more premium.
+
+⸻
+
+ANIMATED BACKGROUND
+
+Replace static background.
+
+Use:
+
+Live animated background
+
+Slow moving particles
+
+Soft floating purple lights
+
+Glass reflections
+
+Subtle motion
+
+Premium feel
+
+The animation must remain lightweight and smooth.
+
+Do NOT use heavy video files.
+
+Do NOT use large MP4 backgrounds.
+
+Implement using animations, gradients, particles, and effects.
+
+Target:
+
+60 FPS
+
+Low battery impact
+
+Fast loading
+
+⸻
+
+WELCOME SCREEN LAYOUT
+
+Center:
+
+Glass Logo Container
+
+Containing:
+
+IX:X
+
+Below Logo:
+
+Welcome to IX:X
+
+Subtitle:
+
+Your Personal SSC Study Companion
+
+Below:
+
+Get Started Button
+
+⸻
+
+GLASS LOGO CONTAINER
+
+The IX:X text must be displayed inside a glassmorphism container.
+
+Requirements:
+
+Rounded corners
+
+Semi-transparent glass
+
+Blur background
+
+Purple glow
+
+Soft shadow
+
+Premium appearance
+
+This should become the visual identity of the app.
+
+⸻
+
+MICRO ANIMATIONS
+
+Logo:
+
+Gentle floating animation
+
+Glow pulse every few seconds
+
+Very subtle movement
+
+Button:
+
+Soft hover animation
+
+Smooth transitions
+
+No bounce
+
+No shake
+
+No flashy effects
+
+⸻
+
+DESIGN GOAL
+
+The first impression should feel like:
+
+A premium modern mobile app
+
+Built in 2026
+
+High quality
+
+Professional
+
+Beautiful
+
+Memorable
+
+The user should immediately feel:
+
+“This looks like a real polished app.”
+
+⸻
+
+DO NOT CHANGE
+
+Quick Setup functionality
+
+Existing study features
+
+Database
+
+Navigation
+
+Analytics
+
+Question Banks
+
+AI Tutor
+
+Progress Tracking
+
+Any existing core functionality
+
+Only improve branding, onboarding flow, logo, and welcome screen presentation.
