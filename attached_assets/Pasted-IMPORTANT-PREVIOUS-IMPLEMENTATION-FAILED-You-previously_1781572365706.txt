@@ -1,0 +1,491 @@
+IMPORTANT - PREVIOUS IMPLEMENTATION FAILED
+
+You previously attempted to implement Mini Dora Mode 🦆.
+
+The implementation is NOT complete.
+
+The previous implementation mostly changed colors and did not implement the required behavior.
+
+This task is a FIX and COMPLETION of the existing implementation.
+
+Before making changes:
+
+1. Review the current Mini Dora Mode implementation.
+2. Compare it against all requirements below.
+3. Identify everything missing.
+4. Implement all missing functionality.
+5. Test every requirement.
+
+Mini Dora Mode is NOT a color theme.
+
+Mini Dora Mode is a complete hidden personality mode.
+
+A user must immediately notice Mini Dora Mode even if all colors were removed.
+
+If the user only notices color changes, the implementation is incorrect.
+
+⸻
+
+DO NOT CHANGE
+
+Study Features
+
+AI Features
+
+Question Banks
+
+PYQs
+
+Analytics
+
+Progress Tracking
+
+Readiness Calculations
+
+Database
+
+Authentication
+
+Navigation
+
+Tabs
+
+Performance
+
+Current User Flow
+
+Core Functionality
+
+⸻
+
+THEME NAME
+
+Mini Dora Mode 🦆
+
+⸻
+
+PASSCODE SYSTEM
+
+Settings → Themes → Mini Dora Mode 🦆
+
+When selected:
+
+Show passcode dialog.
+
+Correct passcode:
+
+746260910
+
+Incorrect passcode:
+
+Show:
+
+Incorrect Passcode
+
+Do not reveal passcode anywhere.
+
+⸻
+
+WELCOME SCREEN AFTER FIRST ACTIVATION
+
+Previous implementation did not properly implement this.
+
+Implement now.
+
+When Mini Dora Mode is enabled:
+
+Before entering the Home Screen:
+
+Show a full screen welcome page.
+
+⸻
+
+Display:
+
+🦆
+
+Welcome Mini Dora 🦆
+
+A special mode has been unlocked 💌
+
+This mode was made specially for you.
+
+Everything you already love is still here.
+
+Just with a few familiar nicknames,
+a little extra motivation,
+and some special touches along the way ♥️
+
+Button:
+
+Let’s Go Barru ♥️
+
+⸻
+
+Only show this screen:
+
+When Mini Dora Mode is first enabled.
+
+If Mini Dora Mode is disabled and enabled again:
+
+Show it again.
+
+⸻
+
+DYNAMIC AUTOMATIC GREETING SYSTEM
+
+This must be fully automatic.
+
+Do not hardcode.
+
+Do not cache.
+
+Do not require app restart.
+
+Use device local time.
+
+Update automatically.
+
+⸻
+
+MORNING
+
+05:00 AM - 11:59 AM
+
+Rotate automatically:
+
+Good Morning Barru ♥️
+
+Today’s mission awaits 🌸
+
+AND
+
+Good Morning Mini Dora 🦆
+
+Let’s collect some study treasures today ✨
+
+⸻
+
+AFTERNOON
+
+12:00 PM - 04:59 PM
+
+Rotate automatically:
+
+Good Afternoon Barru ♥️
+
+Keep going, you’re doing great 🌸
+
+AND
+
+Good Afternoon Mini Dora 🦆
+
+A few more study treasures await ✨
+
+⸻
+
+EVENING
+
+05:00 PM - 08:59 PM
+
+Rotate automatically:
+
+Good Evening Barru ♥️
+
+Let’s finish today’s mission strong 🌸
+
+AND
+
+Good Evening Mini Dora 🦆
+
+You’re closer to your goal than yesterday ✨
+
+⸻
+
+NIGHT
+
+09:00 PM - 04:59 AM
+
+Rotate automatically:
+
+Good Night Barru ♥️
+
+You worked hard today 🌙
+
+AND
+
+Good Night Turtle 🐢♥️
+
+Rest well and recharge for tomorrow ✨
+
+⸻
+
+IMPORTANT
+
+Use ALL greetings.
+
+Do NOT pick one permanently.
+
+Do NOT remove any.
+
+Rotate automatically.
+
+⸻
+
+HOME SCREEN SPECIAL CARD
+
+If this card does not exist:
+
+Create it.
+
+Place it at top of Home Screen.
+
+Only visible in Mini Dora Mode.
+
+Title:
+
+💌 Mini Dora Message
+
+Rotate automatically:
+
+Barru, drink water 💧♥️
+
+Mini Dora, stop overthinking 🦆😘
+
+Turtle, one chapter at a time 🐢🌸
+
+⸻
+
+FLOATING LOVE LETTER BUTTON
+
+If this feature does not exist:
+
+Create it.
+
+Visible on all screens.
+
+Only in Mini Dora Mode.
+
+Position:
+
+Bottom right
+
+Icon:
+
+💌
+
+Glassmorphism style
+
+Purple glow
+
+Soft floating animation
+
+Very subtle movement
+
+⸻
+
+LOVE LETTER BUTTON MESSAGES
+
+When tapped:
+
+Randomly show ONLY these messages:
+
+Barru, drink water 💧♥️
+
+Mini Dora, stop overthinking 🦆😘
+
+Turtle, one chapter at a time 🐢🌸
+
+Do NOT generate any additional messages.
+
+Do NOT use AI.
+
+Do NOT create variations.
+
+⸻
+
+MISSED STUDY DAY MESSAGES
+
+Rotate automatically.
+
+Use BOTH.
+
+Mini Dora 🦆 got distracted today.
+
+Let’s continue tomorrow 😘
+
+AND
+
+Even turtles reach the finish line 🐢❤️
+
+Keep going.
+
+⸻
+
+SUCCESS MESSAGES
+
+Rotate automatically.
+
+Use BOTH.
+
+YAYYYY BARRUUUU ♥️🎉
+
+AND
+
+Turtle unlocked genius mode 🐢👑
+
+⸻
+
+ACHIEVEMENTS
+
+Rename achievement display names in Mini Dora Mode.
+
+🦆 Dora The Explorer
+
+Complete all subjects
+
+♥️ Barru The Brilliant
+
+Score 90%+
+
+🐢 Turtle Power
+
+30-day streak
+
+🌸 Princess Of Persistence
+
+100 study sessions
+
+⸻
+
+STRICT CONTENT LOCK
+
+DO NOT INVENT CONTENT.
+
+DO NOT GENERATE CONTENT.
+
+DO NOT USE AI GENERATED MESSAGES.
+
+DO NOT PARAPHRASE.
+
+DO NOT ADD EXTRA NICKNAMES.
+
+DO NOT ADD EXTRA QUOTES.
+
+ONLY USE THE EXACT TEXT PROVIDED IN THIS DOCUMENT.
+
+If text is not listed here:
+
+It must never appear.
+
+⸻
+
+HEADER
+
+When Mini Dora Mode is active:
+
+Display:
+
+🦆
+
+beside app title.
+
+⸻
+
+THEME COLORS
+
+Background:
+#0F0B1A
+
+Secondary:
+#1A1328
+
+Cards:
+#24193A
+
+Primary Accent:
+#B388FF
+
+Secondary Accent:
+#D6BCFA
+
+Pink Highlight:
+#F9A8D4
+
+Success:
+#A7F3D0
+
+Primary Text:
+#FFFFFF
+
+Secondary Text:
+#D1D5DB
+
+Muted Text:
+#9CA3AF
+
+⸻
+
+ALLOWED EMOJIS
+
+🦆 ♥️ 💌 🌸 🐢 ✨ 🥺 👑 🎉 😘 ❤️ 📚 📝 🎯 🌙
+
+Do not introduce additional emojis.
+
+⸻
+
+TORTOISE AI BUG
+
+The current Tortoise AI implementation is not working correctly.
+
+Investigate.
+
+Fix.
+
+Verify functionality.
+
+Ensure it works in:
+
+Normal Mode
+
+Mini Dora Mode
+
+Mini Dora Mode must never break Tortoise AI.
+
+⸻
+
+ACCEPTANCE TEST
+
+Mini Dora Mode is considered COMPLETE only if:
+
+✓ Welcome page appears
+
+✓ Passcode works
+
+✓ Dynamic greetings work
+
+✓ Greetings automatically change by time
+
+✓ Greetings rotate
+
+✓ Home card exists
+
+✓ Floating 💌 button exists
+
+✓ 💌 button messages work
+
+✓ Achievement names change
+
+✓ Success messages work
+
+✓ Missed day messages work
+
+✓ Header duck icon appears
+
+✓ Tortoise AI works
+
+✓ Colors change
+
+✓ No AI-generated extra messages appear
+
+If any item above is missing, Mini Dora Mode is incomplete.
