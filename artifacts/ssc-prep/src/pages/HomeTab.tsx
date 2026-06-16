@@ -234,6 +234,9 @@ export default function HomeTab() {
           </div>
         </div>
 
+        {/* Weak Topics Alert */}
+        <WeakTopicsAlert />
+
         {/* Readiness Breakdown */}
         <div className="rounded-2xl p-4" style={glassStyle}>
           <h2 className="text-sm font-semibold mb-3 flex items-center justify-between" style={{ color: 'var(--text)' }}>
