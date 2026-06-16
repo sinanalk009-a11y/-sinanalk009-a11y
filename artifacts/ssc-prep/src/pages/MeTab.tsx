@@ -1,10 +1,11 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { Link } from "wouter";
 import { storage } from "../lib/storage";
 import { SUBJECTS } from "../data/syllabusData";
 import { ACHIEVEMENTS } from "../data/achievementsData";
 import { computeReadiness, getReadinessLabel } from "../lib/readinessEngine";
-import { BarChart2, TrendingUp, Award, User, Settings, Target, ChevronRight, Download, Upload, Trash2 } from "lucide-react";
+import { isDoraActive, getDoraAchievement } from "../lib/doraMode";
+import { BarChart2, TrendingUp, Award, Settings, Download, Upload, Trash2 } from "lucide-react";
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from "recharts";
 
 export default function MeTab() {
@@ -14,9 +15,9 @@ export default function MeTab() {
   const achievements = storage.getAchievements();
   const streak = storage.getStreak();
   const chapters = storage.getChapters();
+  const doraActive = isDoraActive();
   const [showResetConfirm, setShowResetConfirm] = useState(false);
 
-  // Per-subject chapter data
   const subjectData = SUBJECTS.map(s => {
     const sub = chapters[s.key] || {};
     const done = Object.values(sub).filter(c => c.done).length;
@@ -26,7 +27,6 @@ export default function MeTab() {
     return { name: s.name.split(' ')[0], pct, avg, icon: s.icon, color: s.color };
   });
 
-  // Score trend (last 10 tests)
   const recentScores = scores.slice(-10).map((s, i) => ({ name: `#${i + 1}`, score: s.score, subject: s.subject }));
 
   function handleExport() {
@@ -69,7 +69,9 @@ export default function MeTab() {
   return (
     <div className="min-h-screen" style={{ background: 'var(--bg)' }}>
       <div className="px-5 pt-10 pb-4 flex items-center justify-between">
-        <h1 className="text-xl font-bold" style={{ color: 'var(--text)' }}>Me 👤</h1>
+        <h1 className="text-xl font-bold" style={{ color: 'var(--text)' }}>
+          {doraActive ? 'Me 🦆' : 'Me 👤'}
+        </h1>
         <Link href="/settings">
           <div className="w-9 h-9 flex items-center justify-center rounded-full" style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
             <Settings className="w-4 h-4" style={{ color: 'var(--text-muted)' }} />
@@ -82,7 +84,7 @@ export default function MeTab() {
         <div className="rounded-2xl p-5" style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
           <div className="flex items-center gap-4">
             <div className="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl" style={{ background: 'var(--accent)22' }}>
-              {profile?.name?.[0]?.toUpperCase() || '👤'}
+              {doraActive ? '🦆' : (profile?.name?.[0]?.toUpperCase() || '👤')}
             </div>
             <div className="flex-1">
               <h2 className="text-lg font-bold" style={{ color: 'var(--text)' }}>{profile?.name || 'Student'}</h2>
@@ -95,7 +97,6 @@ export default function MeTab() {
             </div>
           </div>
 
-          {/* Stats row */}
           <div className="grid grid-cols-4 gap-2 mt-4">
             {[
               { label: 'Streak', value: `${streak.currentStreak}d`, emoji: '🔥' },
@@ -134,7 +135,7 @@ export default function MeTab() {
           </div>
         )}
 
-        {/* Subject-wise Progress Chart */}
+        {/* Subject Coverage */}
         <div className="rounded-2xl p-4" style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
           <h2 className="text-sm font-semibold mb-4 flex items-center gap-2" style={{ color: 'var(--text)' }}>
             <BarChart2 className="w-4 h-4" style={{ color: 'var(--accent)' }} />
@@ -158,27 +159,33 @@ export default function MeTab() {
         <div className="rounded-2xl p-4" style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
           <h2 className="text-sm font-semibold mb-4 flex items-center gap-2" style={{ color: 'var(--text)' }}>
             <Award className="w-4 h-4" style={{ color: '#F59E0B' }} />
-            Achievements — {achievements.length}/{ACHIEVEMENTS.length} Unlocked
+            {doraActive ? '🦆 Achievements' : 'Achievements'} — {achievements.length}/{ACHIEVEMENTS.length} Unlocked
           </h2>
           <div className="grid grid-cols-2 gap-2">
             {ACHIEVEMENTS.map(a => {
               const unlocked = achievements.some(u => u.id === a.id);
               const unlockedAt = achievements.find(u => u.id === a.id)?.unlockedAt;
+              const doraOverride = doraActive ? getDoraAchievement(a.id) : null;
+              const displayIcon = doraOverride?.icon ?? a.icon;
+              const displayTitle = doraOverride?.title ?? a.title;
+              const displayDesc = doraOverride?.description ?? a.description;
               return (
-                <div key={a.id} className="rounded-xl p-3 flex items-start gap-3" style={{ background: unlocked ? 'var(--bg)' : 'var(--bg)', opacity: unlocked ? 1 : 0.45, border: `1px solid ${unlocked ? 'var(--accent)44' : 'var(--border)'}` }}>
-                  <div className="text-2xl flex-shrink-0">{a.icon}</div>
+                <div key={a.id} className="rounded-xl p-3 flex items-start gap-3" style={{ background: 'var(--bg)', opacity: unlocked ? 1 : 0.45, border: `1px solid ${unlocked ? 'var(--accent)44' : 'var(--border)'}` }}>
+                  <div className="text-2xl flex-shrink-0">{displayIcon}</div>
                   <div className="min-w-0">
-                    <p className="text-xs font-semibold" style={{ color: 'var(--text)' }}>{a.title}</p>
-                    <p className="text-[10px] leading-tight" style={{ color: 'var(--text-muted)' }}>{a.description}</p>
+                    <p className="text-xs font-semibold" style={{ color: 'var(--text)' }}>{displayTitle}</p>
+                    <p className="text-[10px] leading-tight" style={{ color: 'var(--text-muted)' }}>{displayDesc}</p>
                     {unlocked && unlockedAt && (
                       <p className="text-[9px] mt-0.5" style={{ color: 'var(--accent)' }}>
                         Unlocked {new Date(unlockedAt).toLocaleDateString()}
                       </p>
                     )}
-                    <span className="text-[9px] px-1.5 py-0.5 rounded-md mt-1 inline-block" style={{
-                      background: a.rarity === 'legendary' ? '#F59E0B22' : a.rarity === 'epic' ? '#8B5CF622' : a.rarity === 'rare' ? '#6366F122' : 'var(--border)',
-                      color: a.rarity === 'legendary' ? '#F59E0B' : a.rarity === 'epic' ? '#8B5CF6' : a.rarity === 'rare' ? '#6366F1' : 'var(--text-muted)',
-                    }}>{a.rarity}</span>
+                    {!doraOverride && (
+                      <span className="text-[9px] px-1.5 py-0.5 rounded-md mt-1 inline-block" style={{
+                        background: a.rarity === 'legendary' ? '#F59E0B22' : a.rarity === 'epic' ? '#8B5CF622' : a.rarity === 'rare' ? '#6366F122' : 'var(--border)',
+                        color: a.rarity === 'legendary' ? '#F59E0B' : a.rarity === 'epic' ? '#8B5CF6' : a.rarity === 'rare' ? '#6366F1' : 'var(--text-muted)',
+                      }}>{a.rarity}</span>
+                    )}
                   </div>
                 </div>
               );

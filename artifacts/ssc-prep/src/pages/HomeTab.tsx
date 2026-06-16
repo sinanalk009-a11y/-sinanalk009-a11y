@@ -7,7 +7,8 @@ import { SUBJECTS, getTotalChapters } from "../data/syllabusData";
 import { ALL_BOARD_PAPERS } from "../data/allPapers";
 import { PREDICTED_PAPERS_2026 } from "../data/predictedPapers";
 import { ACHIEVEMENTS } from "../data/achievementsData";
-import { isDoraActive, getDoraGreeting, getDoraMotivation } from "../lib/doraMode";
+import { isDoraActive, getDoraGreeting, getDoraHomeMessage, getDoraAchievement } from "../lib/doraMode";
+import WeakTopicsAlert from "../components/WeakTopicsAlert";
 
 function ProgressRing({ value, size = 80, stroke = 6, color = 'var(--accent)' }: { value: number; size?: number; stroke?: number; color?: string }) {
   const r = (size - stroke) / 2;
@@ -24,20 +25,22 @@ function ProgressRing({ value, size = 80, stroke = 6, color = 'var(--accent)' }:
 }
 
 export default function HomeTab() {
-  const [profile, setProfile] = useState(storage.getProfile());
-  const [readiness, setReadiness] = useState(computeReadiness());
-  const [chapters, setChapters] = useState(storage.getChapters());
-  const [streak, setStreak] = useState(storage.getStreak());
-  const [achievements, setAchievements] = useState(storage.getAchievements());
+  const [profile] = useState(storage.getProfile());
+  const [readiness] = useState(computeReadiness());
+  const [chapters] = useState(storage.getChapters());
+  const [streak] = useState(storage.getStreak());
+  const [achievements] = useState(storage.getAchievements());
   const [doraActive, setDoraActive] = useState(isDoraActive());
+  const [doraGreeting, setDoraGreeting] = useState(getDoraGreeting());
+  const [doraHomeMsg, setDoraHomeMsg] = useState(getDoraHomeMessage());
 
   useEffect(() => {
-    setProfile(storage.getProfile());
-    setReadiness(computeReadiness());
-    setChapters(storage.getChapters());
-    setStreak(storage.getStreak());
-    setAchievements(storage.getAchievements());
-    setDoraActive(isDoraActive());
+    const interval = setInterval(() => {
+      setDoraActive(isDoraActive());
+      setDoraGreeting(getDoraGreeting());
+      setDoraHomeMsg(getDoraHomeMessage());
+    }, 10000);
+    return () => clearInterval(interval);
   }, []);
 
   const days = getDaysUntilExam();
@@ -58,8 +61,6 @@ export default function HomeTab() {
     ? Math.round(scores.slice(-5).reduce((a, s) => a + (s.score / s.maxMarks) * 100, 0) / Math.min(scores.length, 5))
     : 0;
 
-  const unlockedCount = achievements.length;
-
   const glassStyle = {
     background: 'rgba(255,255,255,0.04)',
     backdropFilter: 'blur(12px)',
@@ -72,7 +73,13 @@ export default function HomeTab() {
       <div className="px-5 pt-10 pb-4 flex items-center justify-between">
         <div>
           {doraActive ? (
-            <h1 className="text-xl font-bold" style={{ color: 'var(--text)' }}>{getDoraGreeting(profile?.name)}</h1>
+            <>
+              <div className="flex items-center gap-1.5 mb-0.5">
+                <span className="text-[10px] font-bold tracking-widest" style={{ color: '#B388FF' }}>ix:x 🦆</span>
+              </div>
+              <h1 className="text-xl font-bold leading-tight" style={{ color: 'var(--text)' }}>{doraGreeting.main}</h1>
+              <p className="text-xs mt-0.5" style={{ color: '#D6BCFA' }}>{doraGreeting.sub}</p>
+            </>
           ) : (
             <>
               <p className="text-xs mb-0.5" style={{ color: 'var(--text-muted)' }}>
@@ -97,7 +104,7 @@ export default function HomeTab() {
 
       <div className="px-4 space-y-4">
 
-        {/* Mini Dora Card */}
+        {/* Mini Dora Home Card */}
         {doraActive && (
           <div className="rounded-3xl p-4 relative overflow-hidden" style={{
             background: 'linear-gradient(135deg, #1A1328ee, #24193Aee)',
@@ -106,16 +113,16 @@ export default function HomeTab() {
           }}>
             <div style={{ position: 'absolute', top: -20, right: -20, width: 80, height: 80, borderRadius: '50%', background: 'radial-gradient(#B388FF20, transparent 70%)', filter: 'blur(8px)' }} />
             <div className="flex items-start gap-3">
-              <div className="text-3xl flex-shrink-0">🦆</div>
+              <div className="text-2xl flex-shrink-0 mt-0.5">💌</div>
               <div className="flex-1">
-                <p className="text-xs font-bold mb-0.5" style={{ color: '#B388FF' }}>Mini Dora Mode</p>
-                <p className="text-sm leading-snug" style={{ color: '#EDE9FF' }}>{getDoraMotivation()}</p>
+                <p className="text-[10px] font-bold uppercase tracking-widest mb-1" style={{ color: '#B388FF' }}>Mini Dora Message</p>
+                <p className="text-sm leading-snug font-medium" style={{ color: '#EDE9FF' }}>{doraHomeMsg}</p>
               </div>
             </div>
           </div>
         )}
 
-        {/* Readiness Hero Card — glass */}
+        {/* Readiness Hero Card */}
         <div className="rounded-3xl p-5 relative overflow-hidden" style={{ ...glassStyle, background: `linear-gradient(135deg, var(--accent)22, var(--accent)08)`, border: '1px solid var(--accent)33' }}>
           <div className="flex items-center justify-between">
             <div>
@@ -145,7 +152,7 @@ export default function HomeTab() {
           </div>
         </div>
 
-        {/* Days Countdown + Target — glass */}
+        {/* Days Countdown + Target */}
         <div className="grid grid-cols-2 gap-3">
           <div className="rounded-2xl p-4" style={glassStyle}>
             <div className="text-3xl font-black mb-1" style={{ color: '#F59E0B' }}>{days}</div>
@@ -198,11 +205,11 @@ export default function HomeTab() {
           </Link>
         </div>
 
-        {/* Subject Radar — glass */}
+        {/* Subject Progress */}
         <div className="rounded-2xl p-4" style={glassStyle}>
           <h2 className="text-sm font-semibold mb-3" style={{ color: 'var(--text)' }}>Subject Progress</h2>
           <div className="space-y-2.5">
-            {SUBJECTS.slice(4, 10).map(s => {
+            {SUBJECTS.slice(0, 6).map(s => {
               const sub = chapters[s.key] || {};
               const done = Object.values(sub).filter(c => c.done).length;
               const pct = s.chapters.length > 0 ? Math.round((done / s.chapters.length) * 100) : 0;
@@ -227,7 +234,7 @@ export default function HomeTab() {
           </div>
         </div>
 
-        {/* Readiness Breakdown — glass */}
+        {/* Readiness Breakdown */}
         <div className="rounded-2xl p-4" style={glassStyle}>
           <h2 className="text-sm font-semibold mb-3 flex items-center justify-between" style={{ color: 'var(--text)' }}>
             Readiness Breakdown
@@ -259,27 +266,30 @@ export default function HomeTab() {
             <h2 className="text-sm font-semibold" style={{ color: 'var(--text)' }}>
               {doraActive ? '🦆 Achievements' : 'Achievements'}
             </h2>
-            <span className="text-xs" style={{ color: 'var(--text-muted)' }}>{unlockedCount}/{ACHIEVEMENTS.length} unlocked</span>
+            <span className="text-xs" style={{ color: 'var(--text-muted)' }}>{achievements.length}/{ACHIEVEMENTS.length} unlocked</span>
           </div>
           <div className="flex gap-2 flex-wrap">
             {ACHIEVEMENTS.slice(0, 6).map(a => {
               const unlocked = achievements.some(u => u.id === a.id);
+              const doraOverride = doraActive ? getDoraAchievement(a.id) : null;
+              const displayIcon = doraOverride?.icon ?? a.icon;
+              const displayTitle = doraOverride?.title ?? a.title;
               return (
-                <div key={a.id} className="flex flex-col items-center gap-1" title={a.title}>
+                <div key={a.id} className="flex flex-col items-center gap-1" title={displayTitle}>
                   <div className="w-10 h-10 rounded-xl flex items-center justify-center text-xl" style={{
                     background: unlocked ? 'var(--accent)22' : 'var(--border)',
                     opacity: unlocked ? 1 : 0.4,
                   }}>
-                    {a.icon}
+                    {displayIcon}
                   </div>
-                  <span className="text-[9px] text-center" style={{ color: 'var(--text-muted)', maxWidth: 44 }}>{a.title.split(' ')[0]}</span>
+                  <span className="text-[9px] text-center" style={{ color: 'var(--text-muted)', maxWidth: 44 }}>{displayTitle.split(' ')[0]}</span>
                 </div>
               );
             })}
           </div>
         </div>
 
-        {/* Streak Calendar (last 7 days) */}
+        {/* Streak Calendar */}
         <div className="rounded-2xl p-4" style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
           <div className="flex items-center justify-between mb-3">
             <h2 className="text-sm font-semibold" style={{ color: 'var(--text)' }}>Study Streak</h2>
@@ -307,9 +317,21 @@ export default function HomeTab() {
               );
             })}
           </div>
-          <p className="text-xs mt-2" style={{ color: 'var(--text-muted)' }}>Best: {streak.longestStreak} days</p>
+          <p className="text-xs mt-2" style={{ color: 'var(--text-muted)' }}>
+            {doraActive
+              ? (streak.currentStreak === 0 ? getDoraMissedMsg() : `Best: ${streak.longestStreak} days 🌸`)
+              : `Best: ${streak.longestStreak} days`}
+          </p>
         </div>
       </div>
     </div>
   );
+}
+
+function getDoraMissedMsg() {
+  const msgs = [
+    'Mini Dora 🦆 got distracted today. Let\'s continue tomorrow 😘',
+    'Even turtles reach the finish line 🐢❤️ Keep going.',
+  ];
+  return msgs[Math.floor(Date.now() / (1000 * 60 * 60 * 24)) % msgs.length];
 }

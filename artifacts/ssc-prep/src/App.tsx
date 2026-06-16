@@ -13,6 +13,7 @@ import Settings from "./pages/Settings";
 import PYQSection from "./pages/PYQSection";
 import RevisionPage from "./pages/RevisionPage";
 import MiniDoraWelcome from "./components/MiniDoraWelcome";
+import DoraLoveLetter from "./components/DoraLoveLetter";
 import TortoiseAI from "./components/TortoiseAI";
 import BottomNav from "./components/BottomNav";
 import { storage } from "./lib/storage";
@@ -22,8 +23,18 @@ import { isDoraActive, shouldShowDoraWelcome } from "./lib/doraMode";
 function AppRoutes() {
   const [location] = useLocation();
   const [currentSubject, setCurrentSubject] = useState<string | undefined>();
+  const [doraActive, setDoraActive] = useState(isDoraActive());
 
   const hideNav = location.startsWith("/paper/") || location === "/focus" || location === "/revision";
+
+  // Listen for theme changes (when user activates/deactivates Dora from Settings)
+  useEffect(() => {
+    function onStorage() { setDoraActive(isDoraActive()); }
+    window.addEventListener("storage", onStorage);
+    // Also poll locally since same-tab storage events don't fire
+    const interval = setInterval(() => setDoraActive(isDoraActive()), 1000);
+    return () => { window.removeEventListener("storage", onStorage); clearInterval(interval); };
+  }, []);
 
   return (
     <div className="min-h-screen pb-20" style={{ background: "var(--bg)", color: "var(--text)" }}>
@@ -44,6 +55,7 @@ function AppRoutes() {
       </Switch>
       {!hideNav && <BottomNav />}
       {!hideNav && <TortoiseAI currentSubject={currentSubject} />}
+      {doraActive && !hideNav && <DoraLoveLetter />}
     </div>
   );
 }
