@@ -11,7 +11,6 @@ export interface Theme {
   textMuted: string;
   gradient: string;
   emoji: string;
-  passcodeProtected?: boolean;
 }
 
 export const THEMES: Theme[] = [
@@ -168,21 +167,6 @@ export const THEMES: Theme[] = [
     textMuted: '#FDE047',
     gradient: 'linear-gradient(135deg, #EAB308, #CA8A04)',
     emoji: '👑',
-  },
-  {
-    id: 'mini_dora',
-    name: 'Mini Dora Mode 🦆',
-    accent: '#B388FF',
-    accentForeground: '#0F0B1A',
-    background: '#0F0B1A',
-    surface: '#1A1328',
-    border: '#2D1F4A',
-    muted: '#3D2F6A',
-    text: '#EDE9FF',
-    textMuted: '#9B8EC4',
-    gradient: 'linear-gradient(135deg, #B388FF, #D6BCFA)',
-    emoji: '🦆',
-    passcodeProtected: true,
   },
 ];
 

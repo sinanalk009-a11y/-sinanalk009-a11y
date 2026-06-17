@@ -1,1 +1,4 @@
 - [SSC Prep App Structure](ssc-prep-structure.md) — key import paths and component conventions for the ix:x SSC prep PWA
+- [Brand & Naming](brand-naming.md) — logo mark = "IX", product name = "ix:x"; never swap them
+- [Mini Dora Architecture](mini-dora-arch.md) — session-based (sessionStorage), 5 sub-themes, lives in Special Features not Themes
+- [Tortoise AI](tortoise-ai.md) — API route at POST /api/gemini; uses @google/genai SDK; GEMINI_API_KEY secret required

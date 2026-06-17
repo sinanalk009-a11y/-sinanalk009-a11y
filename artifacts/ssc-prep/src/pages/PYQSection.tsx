@@ -1,62 +1,120 @@
 import { useState } from "react";
 import { ChevronDown, ChevronUp, Flame, TrendingUp, Star } from "lucide-react";
 import { PYQ_SUBJECTS, type PYQSubject } from "../data/pyqQuestions";
+import TortoiseSolution from "../components/TortoiseSolution";
 
 function probabilityBadge(p?: number, rotationScore?: number) {
   const score = rotationScore ?? p ?? 0;
-  if (score >= 95) return { label: "🔥 Must Do", bg: "#F43F5E22", color: "#F43F5E" };
-  if (score >= 90) return { label: "⚡ Very High", bg: "#F59E0B22", color: "#F59E0B" };
-  if (score >= 85) return { label: "✅ High", bg: "#10B98122", color: "#10B981" };
-  return { label: "📌 Medium", bg: "#6366F122", color: "#6366F1" };
+  if (score >= 95) return { label: "🔥 Must Do",    bg: "#F43F5E22", color: "#F43F5E" };
+  if (score >= 90) return { label: "⚡ Very High",  bg: "#F59E0B22", color: "#F59E0B" };
+  if (score >= 85) return { label: "✅ High",        bg: "#10B98122", color: "#10B981" };
+  return              { label: "📌 Medium",          bg: "#6366F122", color: "#6366F1" };
 }
 
-function QuestionCard({ q }: { q: { id: string; year: string; question: string; topic: string; marks?: number; probability?: number; rotationScore?: number; rotationAnalysis?: string } }) {
-  const [expanded, setExpanded] = useState(false);
+interface QuestionMeta {
+  id: string;
+  year: string;
+  question: string;
+  topic: string;
+  marks?: number;
+  probability?: number;
+  rotationScore?: number;
+  rotationAnalysis?: string;
+}
+
+interface SolutionState {
+  question: QuestionMeta;
+  subject: string;
+}
+
+function QuestionCard({ q, subjectLabel }: { q: QuestionMeta; subjectLabel: string }) {
+  const [expanded,   setExpanded]   = useState(false);
+  const [solution,   setSolution]   = useState<SolutionState | null>(null);
   const badge = probabilityBadge(q.probability, q.rotationScore);
   const score = q.rotationScore ?? q.probability;
 
   return (
-    <div className="rounded-2xl overflow-hidden" style={{ background: "var(--surface)", border: "1px solid var(--border)" }}>
-      <button className="w-full text-left p-4" onClick={() => setExpanded(e => !e)}>
-        <div className="flex items-start justify-between gap-3">
-          <div className="flex-1 min-w-0">
-            <div className="flex items-center gap-2 mb-1.5 flex-wrap">
-              <span className="text-xs font-bold px-2 py-0.5 rounded-md" style={{ background: "var(--accent)22", color: "var(--accent)" }}>
-                {q.year}
-              </span>
-              <span className="text-xs px-2 py-0.5 rounded-md" style={{ background: "var(--border)", color: "var(--text-muted)" }}>
-                {q.topic}
-              </span>
-              <span className="text-xs font-semibold px-2 py-0.5 rounded-md" style={{ background: badge.bg, color: badge.color }}>
-                {badge.label}
-              </span>
-            </div>
-            <p className="text-sm leading-relaxed" style={{ color: "var(--text)" }}>{q.question}</p>
-          </div>
-          <div className="flex-shrink-0 flex flex-col items-center gap-0.5 ml-2">
-            {score && (
-              <div className="text-xs font-bold" style={{ color: badge.color }}>{score}%</div>
-            )}
-            {expanded ? <ChevronUp className="w-4 h-4" style={{ color: "var(--text-muted)" }} /> : <ChevronDown className="w-4 h-4" style={{ color: "var(--text-muted)" }} />}
-          </div>
-        </div>
-      </button>
-
-      {expanded && q.rotationAnalysis && (
-        <div className="px-4 pb-4">
-          <div className="rounded-xl p-3" style={{ background: "var(--bg)", border: "1px solid var(--border)" }}>
-            <div className="flex items-center gap-1.5 mb-1">
-              <TrendingUp className="w-3.5 h-3.5" style={{ color: "var(--accent)" }} />
-              <span className="text-xs font-semibold" style={{ color: "var(--accent)" }}>Rotation Analysis</span>
-              {q.rotationScore && (
-                <span className="ml-auto text-xs font-bold" style={{ color: badge.color }}>Score: {q.rotationScore}</span>
-              )}
-            </div>
-            <p className="text-xs leading-relaxed" style={{ color: "var(--text-muted)" }}>{q.rotationAnalysis}</p>
-          </div>
-        </div>
+    <>
+      {solution && (
+        <TortoiseSolution
+          question={{ ...solution.question, subject: solution.subject }}
+          onClose={() => setSolution(null)}
+        />
       )}
-    </div>
+
+      <div className="rounded-2xl overflow-hidden" style={{ background: "var(--surface)", border: "1px solid var(--border)" }}>
+        <button className="w-full text-left p-4" onClick={() => setExpanded(e => !e)}>
+          <div className="flex items-start justify-between gap-3">
+            <div className="flex-1 min-w-0">
+              <div className="flex items-center gap-2 mb-1.5 flex-wrap">
+                <span className="text-xs font-bold px-2 py-0.5 rounded-md" style={{ background: "var(--accent)22", color: "var(--accent)" }}>
+                  {q.year}
+                </span>
+                <span className="text-xs px-2 py-0.5 rounded-md" style={{ background: "var(--border)", color: "var(--text-muted)" }}>
+                  {q.topic}
+                </span>
+                <span className="text-xs font-semibold px-2 py-0.5 rounded-md" style={{ background: badge.bg, color: badge.color }}>
+                  {badge.label}
+                </span>
+              </div>
+              <p className="text-sm leading-relaxed" style={{ color: "var(--text)" }}>{q.question}</p>
+            </div>
+            <div className="flex-shrink-0 flex flex-col items-center gap-0.5 ml-2">
+              {score && (
+                <div className="text-xs font-bold" style={{ color: badge.color }}>{score}%</div>
+              )}
+              {expanded
+                ? <ChevronUp  className="w-4 h-4" style={{ color: "var(--text-muted)" }} />
+                : <ChevronDown className="w-4 h-4" style={{ color: "var(--text-muted)" }} />}
+            </div>
+          </div>
+        </button>
+
+        {/* 🐢 Get Solution button — always visible */}
+        <div style={{ padding: '0 16px 14px' }}>
+          <button
+            onClick={e => { e.stopPropagation(); setSolution({ question: q, subject: subjectLabel }); }}
+            style={{
+              width: '100%',
+              padding: '10px 14px',
+              borderRadius: 12,
+              border: '1px solid rgba(99,102,241,0.25)',
+              background: 'linear-gradient(135deg, rgba(99,102,241,0.08), rgba(139,92,246,0.08))',
+              color: 'var(--accent)',
+              fontSize: 12,
+              fontWeight: 700,
+              cursor: 'pointer',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: 6,
+              transition: 'all 0.2s ease',
+            }}
+            onMouseOver={e => (e.currentTarget.style.background = 'linear-gradient(135deg, rgba(99,102,241,0.16), rgba(139,92,246,0.16))')}
+            onMouseOut={e => (e.currentTarget.style.background = 'linear-gradient(135deg, rgba(99,102,241,0.08), rgba(139,92,246,0.08))')}
+          >
+            <span>🐢</span>
+            <span>Get Solution with Tortoise</span>
+          </button>
+        </div>
+
+        {/* Rotation analysis (expanded) */}
+        {expanded && q.rotationAnalysis && (
+          <div className="px-4 pb-4">
+            <div className="rounded-xl p-3" style={{ background: "var(--bg)", border: "1px solid var(--border)" }}>
+              <div className="flex items-center gap-1.5 mb-1">
+                <TrendingUp className="w-3.5 h-3.5" style={{ color: "var(--accent)" }} />
+                <span className="text-xs font-semibold" style={{ color: "var(--accent)" }}>Rotation Analysis</span>
+                {q.rotationScore && (
+                  <span className="ml-auto text-xs font-bold" style={{ color: badge.color }}>Score: {q.rotationScore}</span>
+                )}
+              </div>
+              <p className="text-xs leading-relaxed" style={{ color: "var(--text-muted)" }}>{q.rotationAnalysis}</p>
+            </div>
+          </div>
+        )}
+      </div>
+    </>
   );
 }
 
@@ -67,12 +125,11 @@ function SubjectPanel({ subject }: { subject: PYQSubject }) {
     setOpenSections(prev => ({ ...prev, [title]: !prev[title] }));
   };
 
-  const totalQs = subject.sections.reduce((acc, s) => acc + s.questions.length, 0);
-  const mustDo = subject.sections.flatMap(s => s.questions).filter(q => (q.rotationScore ?? q.probability ?? 0) >= 95).length;
+  const totalQs  = subject.sections.reduce((acc, s) => acc + s.questions.length, 0);
+  const mustDo   = subject.sections.flatMap(s => s.questions).filter(q => (q.rotationScore ?? q.probability ?? 0) >= 95).length;
 
   return (
     <div>
-      {/* Subject header */}
       <div className="flex items-center gap-3 px-5 py-3 mb-3">
         <span className="text-2xl">{subject.emoji}</span>
         <div>
@@ -87,7 +144,6 @@ function SubjectPanel({ subject }: { subject: PYQSubject }) {
         )}
       </div>
 
-      {/* Sections */}
       <div className="px-4 space-y-3">
         {subject.sections.map(section => (
           <div key={section.title}>
@@ -99,17 +155,15 @@ function SubjectPanel({ subject }: { subject: PYQSubject }) {
               <span className="text-xs font-semibold" style={{ color: "var(--text)" }}>{section.title}</span>
               <div className="flex items-center gap-2">
                 <span className="text-xs" style={{ color: "var(--text-muted)" }}>{section.questions.length}q</span>
-                {openSections[section.title] ? (
-                  <ChevronUp className="w-4 h-4" style={{ color: "var(--text-muted)" }} />
-                ) : (
-                  <ChevronDown className="w-4 h-4" style={{ color: "var(--text-muted)" }} />
-                )}
+                {openSections[section.title]
+                  ? <ChevronUp   className="w-4 h-4" style={{ color: "var(--text-muted)" }} />
+                  : <ChevronDown className="w-4 h-4" style={{ color: "var(--text-muted)" }} />}
               </div>
             </button>
             {openSections[section.title] && (
               <div className="space-y-2">
                 {section.questions.map(q => (
-                  <QuestionCard key={q.id} q={q} />
+                  <QuestionCard key={q.id} q={q} subjectLabel={subject.label} />
                 ))}
               </div>
             )}
@@ -124,22 +178,24 @@ export default function PYQSection() {
   const [activeSubject, setActiveSubject] = useState(PYQ_SUBJECTS[0].key);
   const subject = PYQ_SUBJECTS.find(s => s.key === activeSubject)!;
 
-  const totalMustDo = PYQ_SUBJECTS.flatMap(s => s.sections.flatMap(sec => sec.questions)).filter(q => (q.rotationScore ?? q.probability ?? 0) >= 95).length;
+  const totalMustDo = PYQ_SUBJECTS
+    .flatMap(s => s.sections.flatMap(sec => sec.questions))
+    .filter(q => (q.rotationScore ?? q.probability ?? 0) >= 95).length;
 
   return (
     <div className="min-h-screen pb-24" style={{ background: "var(--bg)" }}>
       {/* Header */}
       <div className="px-5 pt-10 pb-3">
         <h1 className="text-xl font-bold" style={{ color: "var(--text)" }}>PYQ Bank 🔥</h1>
-        <p className="text-xs mt-0.5" style={{ color: "var(--text-muted)" }}>Previous Year Questions with rotation analysis · {totalMustDo} must-do topics</p>
+        <p className="text-xs mt-0.5" style={{ color: "var(--text-muted)" }}>Previous Year Questions · {totalMustDo} must-do · 🐢 AI solutions on every question</p>
       </div>
 
       {/* Legend */}
       <div className="mx-4 mb-4 p-3 rounded-2xl flex items-center gap-4 flex-wrap" style={{ background: "var(--surface)", border: "1px solid var(--border)" }}>
         {[
-          { label: "🔥 Must Do", desc: "95%+ rotation", color: "#F43F5E" },
-          { label: "⚡ Very High", desc: "90–95%", color: "#F59E0B" },
-          { label: "✅ High", desc: "85–90%", color: "#10B981" },
+          { label: "🔥 Must Do",  desc: "95%+ rotation",  color: "#F43F5E" },
+          { label: "⚡ Very High", desc: "90–95%",          color: "#F59E0B" },
+          { label: "✅ High",      desc: "85–90%",          color: "#10B981" },
         ].map(item => (
           <div key={item.label} className="flex items-center gap-1.5">
             <span className="text-xs font-semibold" style={{ color: item.color }}>{item.label}</span>
@@ -163,8 +219,8 @@ export default function PYQSection() {
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-all flex-shrink-0"
               style={{
                 background: activeSubject === s.key ? "var(--accent)" : "var(--surface)",
-                color: activeSubject === s.key ? "var(--accent-fg)" : "var(--text-muted)",
-                border: "1px solid var(--border)",
+                color:      activeSubject === s.key ? "var(--accent-fg)" : "var(--text-muted)",
+                border:     "1px solid var(--border)",
               }}
             >
               <span>{s.emoji}</span>
@@ -172,7 +228,7 @@ export default function PYQSection() {
               {mustDo > 0 && (
                 <span className="rounded-full text-[10px] font-bold px-1" style={{
                   background: activeSubject === s.key ? "rgba(255,255,255,0.25)" : "#F43F5E33",
-                  color: activeSubject === s.key ? "white" : "#F43F5E",
+                  color:      activeSubject === s.key ? "white" : "#F43F5E",
                 }}>
                   {mustDo}🔥
                 </span>
@@ -182,7 +238,6 @@ export default function PYQSection() {
         })}
       </div>
 
-      {/* Subject content */}
       <SubjectPanel subject={subject} />
     </div>
   );
