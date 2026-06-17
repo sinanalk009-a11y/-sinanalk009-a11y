@@ -1,0 +1,515 @@
+PYQ + TORTOISE AI SMART SOLUTION SYSTEM
+
+IMPORTANT:
+
+Tortoise AI already exists in this project.
+
+Do NOT remove it.
+
+Do NOT replace it.
+
+Do NOT create another AI assistant.
+
+Do NOT create another chatbot.
+
+Do NOT switch to OpenAI.
+
+Do NOT switch to Claude.
+
+Continue using the existing Tortoise AI system and Gemini integration.
+
+⸻
+
+GOAL
+
+Every PYQ question should have its own AI teacher.
+
+A student should be able to understand any PYQ question with one click.
+
+The experience should feel like having a personal tutor beside every question.
+
+⸻
+
+NEW BUTTON
+
+For EVERY PYQ question displayed:
+
+Add:
+
+🐢 Get Solution with Tortoise
+
+⸻
+
+BUTTON POSITION
+
+Place directly below the question.
+
+Place before answer options.
+
+Visible on every PYQ question.
+
+⸻
+
+BUTTON ACTION
+
+When the user clicks:
+
+🐢 Get Solution with Tortoise
+
+Automatically send:
+
+Question Text
+
+All Answer Options
+
+Subject
+
+Chapter
+
+Topic
+
+Question Metadata
+
+Any Available PYQ Information
+
+⸻
+
+The user should NEVER need to copy-paste the question.
+
+Everything should happen automatically.
+
+⸻
+
+AI SOLUTION MODAL
+
+Open a premium modal window.
+
+The modal must automatically adapt to the currently active theme.
+
+The modal must support ALL themes available in the application.
+
+⸻
+
+REQUIRED THEME COMPATIBILITY
+
+✓ Liquid Glass Theme
+
+✓ Dark Theme
+
+✓ Light Theme
+
+✓ Mini Dora Pink Dream
+
+✓ Mini Dora Love Letters
+
+✓ Mini Dora Classic
+
+✓ Mini Dora Turtle Garden
+
+✓ Mini Dora Goodnight Barru
+
+✓ All existing themes currently present
+
+✓ Any custom themes
+
+✓ Any future themes added later
+
+⸻
+
+THEME BEHAVIOR
+
+Do NOT use fixed colors.
+
+Do NOT hardcode backgrounds.
+
+Do NOT hardcode button colors.
+
+Do NOT hardcode text colors.
+
+Do NOT hardcode modal styling.
+
+Instead:
+
+Inherit all styling dynamically from the active global theme system.
+
+⸻
+
+EXAMPLES
+
+If active theme is:
+
+✨ Liquid Glass
+
+Modal automatically becomes Liquid Glass.
+
+⸻
+
+If active theme is:
+
+🌙 Dark Theme
+
+Modal automatically becomes Dark Theme.
+
+⸻
+
+If active theme is:
+
+🌸 Pink Dream
+
+Modal automatically becomes Pink Dream.
+
+⸻
+
+If active theme is:
+
+💌 Love Letters
+
+Modal automatically becomes Love Letters.
+
+⸻
+
+If active theme is:
+
+🐢 Turtle Garden
+
+Modal automatically becomes Turtle Garden.
+
+⸻
+
+If active theme is:
+
+🌙 Goodnight Barru
+
+Modal automatically becomes Goodnight Barru.
+
+⸻
+
+DESIGN REQUIREMENTS
+
+The modal should always feel like a native part of the current theme.
+
+The modal must never appear visually disconnected from the rest of the app.
+
+Theme switching should automatically affect the modal.
+
+⸻
+
+FUTURE PROOFING
+
+The modal must inherit styling from the central theme engine.
+
+If new themes are added later, the modal should automatically support them without requiring code changes.
+
+⸻
+
+SOLUTION FORMAT
+
+SECTION 1
+
+✅ Correct Answer
+
+Display the correct answer clearly.
+
+⸻
+
+SECTION 2
+
+📖 Explanation
+
+Provide a student-friendly explanation.
+
+Simple language.
+
+Easy to understand.
+
+⸻
+
+SECTION 3
+
+🧠 Why This Answer Is Correct
+
+Provide step-by-step reasoning.
+
+⸻
+
+SECTION 4
+
+❌ Why Other Options Are Wrong
+
+Explain each incorrect option briefly.
+
+⸻
+
+SECTION 5
+
+💡 Exam Tip
+
+Provide a short SSC-focused exam tip.
+
+⸻
+
+EXPLAIN SIMPLER FEATURE
+
+Inside the solution modal add:
+
+🐢 Explain Simpler
+
+⸻
+
+BUTTON ACTION
+
+When clicked:
+
+Do NOT generate a different answer.
+
+Do NOT change the correct answer.
+
+Do NOT change the explanation topic.
+
+Simply explain the same solution again using simpler language.
+
+⸻
+
+EXPLAIN SIMPLER STYLE
+
+Explain as if teaching:
+
+A student who is struggling.
+
+Use:
+
+Short sentences.
+
+Simple words.
+
+Easy examples.
+
+Friendly explanations.
+
+⸻
+
+EXAMPLE
+
+Original:
+
+Photosynthesis is the process by which plants convert sunlight into energy.
+
+⸻
+
+Explain Simpler:
+
+Plants use sunlight to make food.
+
+Just like we eat food to get energy,
+
+plants use sunlight to make their food and survive.
+
+⸻
+
+COPY BUTTON
+
+Inside solution modal add:
+
+📋 Copy Explanation
+
+⸻
+
+ACTION
+
+Copy the complete explanation.
+
+Copy:
+
+Correct Answer
+
+Explanation
+
+Why Correct
+
+Why Others Are Wrong
+
+Exam Tip
+
+⸻
+
+SAVE FOR REVISION
+
+Inside solution modal add:
+
+🔖 Save For Revision
+
+⸻
+
+ACTION
+
+Save the question.
+
+Save the explanation.
+
+Save AI response.
+
+Create a revision list.
+
+User can revisit later.
+
+⸻
+
+MARK IMPORTANT
+
+Inside solution modal add:
+
+⭐ Mark Important
+
+⸻
+
+ACTION
+
+Add question to Important Questions.
+
+⸻
+
+LOADING EXPERIENCE
+
+While Gemini is generating the explanation:
+
+Show a premium loading screen.
+
+⸻
+
+Display:
+
+🐢 Tortoise AI is thinking…
+
+⸻
+
+Rotate messages:
+
+Analyzing the question…
+
+Checking concepts…
+
+Preparing explanation…
+
+Making it easy to understand…
+
+Almost ready…
+
+⸻
+
+Use current active theme styling.
+
+⸻
+
+CACHING
+
+Do NOT call Gemini repeatedly.
+
+Cache generated explanations.
+
+⸻
+
+If the same question is opened again:
+
+Use cached explanation.
+
+⸻
+
+Benefits:
+
+Faster
+
+Less API usage
+
+Better user experience
+
+⸻
+
+FALLBACK
+
+If Gemini fails:
+
+Show:
+
+Unable to generate explanation right now.
+
+Please try again.
+
+⸻
+
+PERFORMANCE
+
+Must support:
+
+Hundreds of Questions
+
+Thousands of Questions
+
+Large PYQ Databases
+
+Without slowing down the application.
+
+⸻
+
+FUTURE SUPPORT
+
+Design architecture so it can later support:
+
+Text Questions
+
+Image Questions
+
+Math Questions
+
+Science Diagrams
+
+History Questions
+
+Geography Maps
+
+Without redesigning the feature.
+
+⸻
+
+IMPORTANT
+
+Use the existing Tortoise AI system.
+
+Use the existing Gemini integration.
+
+Do NOT create another AI provider.
+
+Do NOT create another chatbot.
+
+Do NOT remove existing Tortoise functionality.
+
+Extend the current Tortoise AI infrastructure.
+
+⸻
+
+FINAL GOAL
+
+Every PYQ question should have:
+
+🐢 Get Solution with Tortoise
+
+And every generated solution should provide:
+
+✅ Correct Answer
+
+📖 Explanation
+
+🧠 Why Correct
+
+❌ Why Others Are Wrong
+
+💡 Exam Tip
+
+🐢 Explain Simpler
+
+📋 Copy Explanation
+
+🔖 Save For Revision
+
+⭐ Mark Important
+
+The feature should feel like a personal AI tutor built directly into every PYQ question.

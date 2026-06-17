@@ -1,0 +1,654 @@
+PROJECT IMPORT + COMPLETE MINI DORA MODE REBUILD
+
+IMPORTANT:
+
+I am uploading my complete project.
+
+You must first import and analyze the project before writing code.
+
+Do NOT immediately start editing files.
+
+First understand the existing architecture.
+
+⸻
+
+STEP 1 - PROJECT ANALYSIS
+
+After import, identify:
+
+* Home Screen files
+* Settings files
+* Theme system files
+* Achievement files
+* Greeting files
+* Navigation files
+* Tortoise AI files
+
+Then explain:
+
+1. Which file controls themes.
+2. Which file controls settings.
+3. Which file controls Home Screen.
+4. Which file controls achievements.
+5. Which file controls greetings.
+6. Which file controls Tortoise AI.
+
+Only after analysis begin implementation.
+
+⸻
+
+CURRENT SITUATION
+
+Mini Dora Mode already exists.
+
+Currently it is inside:
+
+Settings
+→ Themes
+→ Mini Dora Mode
+
+Current behavior:
+
+Mini Dora Mode mostly changes colors.
+
+This implementation is incomplete.
+
+The user should immediately notice Mini Dora Mode even if colors were removed.
+
+If only colors change, the implementation has failed.
+
+⸻
+
+REMOVE MINI DORA MODE FROM THEMES
+
+CURRENT:
+
+Settings
+→ Themes
+→ Mini Dora Mode
+
+REMOVE IT FROM THERE.
+
+Mini Dora Mode is NOT a theme.
+
+Mini Dora Mode is a special hidden experience.
+
+⸻
+
+CREATE NEW SETTINGS SECTION
+
+Create a completely separate section:
+
+✨ Special Features
+
+Location:
+
+Settings
+
+Appearance
+
+Notifications
+
+AI Settings
+
+Data & Backup
+
+✨ Special Features
+
+⸻
+
+Inside:
+
+🦆 Mini Dora Mode
+
+Only this option should exist there.
+
+⸻
+
+OPENING MINI DORA MODE
+
+When user taps:
+
+🦆 Mini Dora Mode
+
+Show passcode screen.
+
+⸻
+
+Passcode:
+
+746260910
+
+Incorrect:
+
+Incorrect Passcode
+
+Do not reveal passcode anywhere.
+
+⸻
+
+AFTER PASSCODE
+
+Do NOT immediately open the app.
+
+Show loading transition.
+
+Then show:
+
+MINI DORA WELCOME PAGE
+
+⸻
+
+MINI DORA WELCOME PAGE
+
+Top:
+
+🦆
+
+Title:
+
+Welcome Mini Dora 🦆
+
+Subtitle:
+
+A special mode has been unlocked 💌
+
+Message:
+
+This mode was made specially for you.
+
+Everything you already love is still here.
+
+Just with a few familiar nicknames,
+a little extra motivation,
+and some special touches along the way ♥️
+
+Button:
+
+Let’s Go Barru ♥️
+
+⸻
+
+Button Action:
+
+Enter Mini Dora Mode
+
+⸻
+
+MINI DORA MODE STRUCTURE
+
+Mini Dora Mode is NOT one theme.
+
+Mini Dora Mode contains multiple themes.
+
+⸻
+
+FLOW
+
+Settings
+
+→ ✨ Special Features
+
+→ 🦆 Mini Dora Mode
+
+→ Passcode
+
+→ Welcome Page
+
+→ Enter Mini Dora Mode
+
+→ Theme Selection
+
+⸻
+
+MINI DORA THEME SELECTOR
+
+Inside Mini Dora Mode create:
+
+Choose Your Dora Theme
+
+⸻
+
+Theme 1
+
+🌸 Pink Dream
+
+THIS IS THE PRIMARY THEME
+
+THIS MUST BE THE DEFAULT SELECTED THEME
+
+When user enters Mini Dora Mode:
+
+Pink Dream loads automatically.
+
+⸻
+
+Theme 2
+
+💌 Love Letters
+
+⸻
+
+Theme 3
+
+🦆 Mini Dora Classic
+
+⸻
+
+Theme 4
+
+🐢 Turtle Garden
+
+⸻
+
+Theme 5
+
+🌙 Goodnight Barru
+
+⸻
+
+PINK DREAM (PRIMARY THEME)
+
+This is the main Mini Dora theme.
+
+Use the uploaded reference image as inspiration.
+
+Requirements:
+
+Soft pink gradients
+
+Premium appearance
+
+Modern mobile app style
+
+Glassmorphism
+
+Rounded corners
+
+Elegant cards
+
+Subtle glow
+
+Romantic but mature
+
+Not childish
+
+Not cartoon
+
+Not anime
+
+⸻
+
+Colors
+
+Background:
+#FFF1F7
+
+Cards:
+#FBCFE8
+
+Primary:
+#F472B6
+
+Secondary:
+#F9A8D4
+
+Accent:
+#EC4899
+
+Text:
+#831843
+
+⸻
+
+LOVE LETTERS
+
+Background:
+#FFF7ED
+
+Cards:
+#FFEDD5
+
+Accent:
+#FB7185
+
+Text:
+#881337
+
+⸻
+
+MINI DORA CLASSIC
+
+Background:
+#FDF2F8
+
+Cards:
+#FBCFE8
+
+Accent:
+#DB2777
+
+Text:
+#831843
+
+⸻
+
+TURTLE GARDEN
+
+Background:
+#F0FDF4
+
+Cards:
+#DCFCE7
+
+Accent:
+#22C55E
+
+Text:
+#14532D
+
+⸻
+
+GOODNIGHT BARRU
+
+Background:
+#0F172A
+
+Cards:
+#1E293B
+
+Accent:
+#A78BFA
+
+Text:
+#F8FAFC
+
+⸻
+
+SESSION MODE
+
+Mini Dora Mode must behave similar to Incognito Mode.
+
+Normal App
+
+↓
+
+User enables Mini Dora Mode
+
+↓
+
+User enters Mini Dora Experience
+
+↓
+
+User closes browser/app
+
+↓
+
+Mini Dora Mode automatically ends
+
+↓
+
+Next launch starts in Normal Mode
+
+⸻
+
+Mini Dora Mode must NEVER remain permanently enabled.
+
+User must unlock it every session.
+
+⸻
+
+AUTOMATIC DYNAMIC GREETINGS
+
+Use device local time.
+
+Automatic.
+
+No hardcoded values.
+
+No manual refresh.
+
+⸻
+
+MORNING
+
+Good Morning Barru ♥️
+
+Today’s mission awaits 🌸
+
+AND
+
+Good Morning Mini Dora 🦆
+
+Let’s collect some study treasures today ✨
+
+⸻
+
+AFTERNOON
+
+Good Afternoon Barru ♥️
+
+Keep going, you’re doing great 🌸
+
+AND
+
+Good Afternoon Mini Dora 🦆
+
+A few more study treasures await ✨
+
+⸻
+
+EVENING
+
+Good Evening Barru ♥️
+
+Let’s finish today’s mission strong 🌸
+
+AND
+
+Good Evening Mini Dora 🦆
+
+You’re closer to your goal than yesterday ✨
+
+⸻
+
+NIGHT
+
+Good Night Barru ♥️
+
+You worked hard today 🌙
+
+AND
+
+Good Night Turtle 🐢♥️
+
+Rest well and recharge for tomorrow ✨
+
+⸻
+
+Use all greetings.
+
+Rotate automatically.
+
+⸻
+
+HOME SCREEN SPECIAL CARD
+
+Only visible inside Mini Dora Mode.
+
+Title:
+
+💌 Mini Dora Message
+
+Rotate:
+
+Barru, drink water 💧♥️
+
+Mini Dora, stop overthinking 🦆😘
+
+Turtle, one chapter at a time 🐢🌸
+
+⸻
+
+FLOATING LOVE LETTER
+
+Visible on all screens inside Mini Dora Mode.
+
+Bottom right corner.
+
+Icon:
+
+💌
+
+Glassmorphism style.
+
+Soft glow.
+
+Floating animation.
+
+⸻
+
+LOVE LETTER POPUP
+
+When clicked:
+
+Randomly show ONLY:
+
+Barru, drink water 💧♥️
+
+Mini Dora, stop overthinking 🦆😘
+
+Turtle, one chapter at a time 🐢🌸
+
+Never generate new messages.
+
+⸻
+
+MISSED STUDY DAY
+
+Use:
+
+Mini Dora 🦆 got distracted today.
+
+Let’s continue tomorrow 😘
+
+AND
+
+Even turtles reach the finish line 🐢❤️
+
+Keep going.
+
+⸻
+
+SUCCESS MESSAGES
+
+Use:
+
+YAYYYY BARRUUUU ♥️🎉
+
+AND
+
+Turtle unlocked genius mode 🐢👑
+
+⸻
+
+ACHIEVEMENTS
+
+Inside Mini Dora Mode rename achievement display names:
+
+🦆 Dora The Explorer
+Complete all subjects
+
+♥️ Barru The Brilliant
+Score 90%+
+
+🐢 Turtle Power
+30-day streak
+
+🌸 Princess Of Persistence
+100 study sessions
+
+⸻
+
+HEADER
+
+When Mini Dora Mode is active:
+
+Display:
+
+🦆
+
+beside app title.
+
+⸻
+
+STRICT CONTENT LOCK
+
+Never generate new nicknames.
+
+Never generate new messages.
+
+Never generate AI motivational quotes.
+
+Only use the exact text provided in this document.
+
+⸻
+
+TORTOISE AI
+
+Investigate current implementation.
+
+Fix all issues.
+
+Verify functionality.
+
+Test in:
+
+Normal Mode
+
+Mini Dora Mode
+
+⸻
+
+ACCEPTANCE TEST
+
+Implementation is complete ONLY IF:
+
+✓ Mini Dora removed from Themes
+
+✓ New ✨ Special Features section created
+
+✓ Mini Dora Mode exists there
+
+✓ Passcode works
+
+✓ Welcome page appears
+
+✓ Theme selector appears
+
+✓ Pink Dream is default
+
+✓ Dynamic greetings work
+
+✓ Greetings rotate
+
+✓ Home card exists
+
+✓ Floating 💌 exists
+
+✓ Achievement names change
+
+✓ Success messages work
+
+✓ Missed day messages work
+
+✓ Header duck icon appears
+
+✓ Session-only mode works
+
+✓ Tortoise AI works
+
+✓ More than colors change
+
+If only colors change, implementation has failed.

@@ -1,0 +1,539 @@
+FIREBASE AUTHENTICATION + CLOUD SAVE + ADMIN PANEL IMPLEMENTATION
+
+IMPORTANT
+
+This project will be deployed using:
+
+GitHub
++
+Vercel
+
+The implementation must be fully compatible with both.
+
+Do NOT use:
+
+Replit Auth
+
+Replit Database
+
+Replit KV
+
+Replit Storage
+
+Replit Secrets as permanent storage
+
+Any Replit-specific backend
+
+Use Firebase instead.
+
+⸻
+
+ANALYZE FIRST
+
+Before writing any code:
+
+1. Analyze current project architecture.
+2. Identify settings files.
+3. Identify profile files.
+4. Identify theme files.
+5. Identify user progress files.
+6. Identify achievement files.
+7. Identify streak files.
+8. Identify Tortoise AI files.
+9. Identify any existing storage systems.
+10. Identify any Replit-specific dependencies.
+
+Do NOT create duplicate systems.
+
+Modify existing systems wherever possible.
+
+⸻
+
+AUTHENTICATION
+
+Implement Firebase Authentication.
+
+Provider:
+
+Google Sign In
+
+Architecture should be future-ready for:
+
+Email Login
+
+Apple Login
+
+GitHub Login
+
+but only Google Sign-In needs to be implemented now.
+
+⸻
+
+LOGIN FLOW
+
+When app opens:
+
+If user is NOT logged in:
+
+Show Login Screen.
+
+⸻
+
+LOGIN SCREEN
+
+Branding:
+
+IX
+
+IX:X
+
+AI Study Companion
+
+for Maharashtra SSC
+
+⸻
+
+Button:
+
+Continue with Google
+
+⸻
+
+After successful login:
+
+Redirect to Home Screen.
+
+⸻
+
+USER PROFILE
+
+Store:
+
+Firebase UID
+
+Name
+
+Email
+
+Profile Photo
+
+Account Creation Date
+
+Last Login
+
+⸻
+
+Add inside Settings:
+
+Profile Avatar
+
+Name
+
+Email
+
+Logout Button
+
+⸻
+
+FIRESTORE DATABASE
+
+Use Firestore.
+
+Create scalable structure.
+
+⸻
+
+users
+
+users/{uid}
+
+⸻
+
+Store:
+
+Profile
+
+Progress
+
+Achievements
+
+Settings
+
+Streaks
+
+Mock Tests
+
+Readiness Scores
+
+Revision Lists
+
+Important Questions
+
+Mini Dora Preferences
+
+Theme Preferences
+
+Future User Data
+
+⸻
+
+CLOUD SAVE
+
+Automatically save:
+
+Study Progress
+
+Completed Chapters
+
+Achievements
+
+Streaks
+
+Mock Test Scores
+
+Readiness Scores
+
+Settings
+
+Theme Preferences
+
+Mini Dora Preferences
+
+Revision Data
+
+Important Questions
+
+⸻
+
+CLOUD SYNC
+
+User logs in on Phone
+
+↓
+
+Studies
+
+↓
+
+Closes App
+
+↓
+
+Logs in on Laptop
+
+↓
+
+Everything is restored automatically.
+
+⸻
+
+OFFLINE SUPPORT
+
+If internet unavailable:
+
+Use local cache.
+
+Sync automatically when internet returns.
+
+⸻
+
+FIREBASE CONFIG
+
+Use environment variables.
+
+DO NOT hardcode credentials.
+
+Required:
+
+VITE_FIREBASE_API_KEY
+
+VITE_FIREBASE_AUTH_DOMAIN
+
+VITE_FIREBASE_PROJECT_ID
+
+VITE_FIREBASE_STORAGE_BUCKET
+
+VITE_FIREBASE_MESSAGING_SENDER_ID
+
+VITE_FIREBASE_APP_ID
+
+VITE_FIREBASE_MEASUREMENT_ID
+
+⸻
+
+SECURITY
+
+Current Firestore rules are deny-all.
+
+Replace with proper secure rules.
+
+Requirements:
+
+Authenticated users can only access their own data.
+
+Users must never access another user’s records.
+
+Public access must be blocked.
+
+⸻
+
+ADMIN PANEL
+
+IMPORTANT
+
+Only admin accounts can access.
+
+Normal users must never access it.
+
+⸻
+
+ADMIN EMAIL
+
+sinanalekar9192@gmail.com
+
+⸻
+
+ADMIN ROUTE
+
+Create:
+
+/admin
+
+⸻
+
+ACCESS CONTROL
+
+If logged-in email:
+
+sinanalekar9192@gmail.com
+
+Allow access.
+
+Otherwise:
+
+Block access completely.
+
+Hide admin links.
+
+Hide admin UI.
+
+⸻
+
+ADMIN DASHBOARD
+
+Show:
+
+Total Users
+
+Daily Active Users
+
+Weekly Active Users
+
+Monthly Active Users
+
+Total Study Sessions
+
+Total Mock Tests
+
+Total Achievements Earned
+
+Total Streaks
+
+Total Revision Saves
+
+Total Important Questions Saved
+
+Tortoise AI Usage Count
+
+Recent Signups
+
+⸻
+
+USER MANAGEMENT
+
+View:
+
+Name
+
+Email
+
+Creation Date
+
+Last Login
+
+Achievements
+
+Streak
+
+Progress
+
+⸻
+
+ANNOUNCEMENTS
+
+Admin can create announcement.
+
+Announcement visible to all users.
+
+⸻
+
+FEATURE FLAGS
+
+Admin can enable or disable:
+
+Mini Dora Mode
+
+Tortoise AI
+
+Announcements
+
+Experimental Features
+
+⸻
+
+USER ANALYTICS
+
+Show:
+
+Most Used Subject
+
+Most Used Feature
+
+Most Attempted Mock Test
+
+Most Opened Screen
+
+Most Used Theme
+
+⸻
+
+TORTOISE AI ANALYTICS
+
+Track:
+
+Questions Explained
+
+Explain Simpler Usage
+
+Revision Saves
+
+Important Question Saves
+
+⸻
+
+ADMIN SECURITY
+
+Protect all admin routes.
+
+Protect all admin APIs.
+
+Protect all admin Firestore queries.
+
+Never trust frontend-only checks.
+
+Verify admin email before loading data.
+
+⸻
+
+RESPONSIVE DESIGN
+
+Admin dashboard must work on:
+
+Desktop
+
+Android
+
+iPhone
+
+Tablet
+
+⸻
+
+GITHUB + VERCEL REQUIREMENTS
+
+Must run after:
+
+git clone
+
+npm install
+
+npm run dev
+
+⸻
+
+Must build successfully:
+
+npm run build
+
+⸻
+
+Must deploy successfully on:
+
+Vercel
+
+⸻
+
+No Replit dependency should remain.
+
+⸻
+
+DOCUMENTATION REQUIRED
+
+After implementation provide:
+
+1. Files Created
+2. Files Modified
+3. Firebase Setup Summary
+4. Firestore Collections Created
+5. Security Rules Implemented
+6. Admin System Architecture
+7. Environment Variables Required
+8. GitHub Deployment Steps
+9. Vercel Deployment Steps
+10. Any Remaining Manual Steps
+
+⸻
+
+ACCEPTANCE TEST
+
+Implementation is complete ONLY IF:
+
+✓ Google Login Works
+
+✓ Logout Works
+
+✓ User Profile Works
+
+✓ Firestore Saves Data
+
+✓ Cloud Sync Works
+
+✓ Progress Persists Across Devices
+
+✓ Settings Sync Works
+
+✓ Theme Sync Works
+
+✓ Mini Dora Preferences Sync
+
+✓ Revision Lists Sync
+
+✓ Important Questions Sync
+
+✓ Firestore Rules Secure
+
+✓ Admin Panel Exists
+
+✓ Admin Access Restricted
+
+✓ User Analytics Visible
+
+✓ Announcement System Works
+
+✓ Build Passes
+
+✓ GitHub Compatible
+
+✓ Vercel Compatible
+
+If any Firebase feature depends on Replit services, the implementation has failed.
